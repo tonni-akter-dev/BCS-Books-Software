@@ -1,0 +1,71 @@
+{
+  "topic_id": "ict-03",
+  "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+  "section": "তথ্যপ্রযুক্তি",
+  "topic": "তথ্যপ্রযুক্তি",
+  "title": "নেটওয়ার্ক ও ইন্টারনেট",
+  "note": [
+    "নেটওয়ার্কের ধরন: PAN (ব্লুটুথ), LAN, MAN, WAN।",
+    "ইন্টারনেটের সূচনা আরপানেট (ARPANET, ১৯৬৯) থেকে; WWW-এর উদ্ভাবক টিম বার্নার্স-লি।",
+    "Wi-Fi-এর মান IEEE 802.11; WiMAX-এর মান IEEE 802.16।"
+  ],
+  "study_md": null,
+  "questions": [
+    {
+      "id": "ict-03-q01",
+      "options": [
+        "টিম বার্নার্স-লি",
+        "মার্ক জাকারবার্গ",
+        "বিল গেটস",
+        "ভিন্টন সার্ফ"
+      ],
+      "answer": 0,
+      "explanation": "টিম বার্নার্স-লি।",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "World Wide Web-এর উদ্ভাবক কে?"
+    },
+    {
+      "id": "ict-03-q02",
+      "options": [
+        "LAN",
+        "INTRANET",
+        "ARPANET",
+        "ETHERNET"
+      ],
+      "answer": 2,
+      "explanation": "১৯৬৯ সালের ARPANET।",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "ইন্টারনেটের পূর্বসূরি কোনটি?"
+    },
+    {
+      "id": "ict-03-q03",
+      "options": [
+        "IEEE 802.3",
+        "IEEE 802.11",
+        "IEEE 802.15",
+        "IEEE 802.16"
+      ],
+      "answer": 1,
+      "explanation": "IEEE 802.11।",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "Wi-Fi-এর আন্তর্জাতিক মান কোনটি?"
+    },
+    {
+      "id": "ict-03-q04",
+      "options": [
+        "WAN",
+        "PAN",
+        "MAN",
+        "LAN"
+      ],
+      "answer": 1,
+      "explanation": "Personal Area Network।",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "ব্লুটুথ কোন ধরনের নেটওয়ার্ক?"
+    }
+  ]
+}

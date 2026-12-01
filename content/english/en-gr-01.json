@@ -1,0 +1,86 @@
+{
+  "topic_id": "en-gr-01",
+  "subject": "ইংরেজি",
+  "section": "Grammar",
+  "topic": "Parts of Speech",
+  "title": "Noun, Pronoun, Adjective, Verb, Adverb, Preposition, Conjunction",
+  "note": [
+    "একটি শব্দ বাক্যে কী কাজ করছে তার ওপর নির্ভর করে সেটি কোন Parts of Speech।",
+    "Non-finite verb: Infinitive (to go), Gerund (Swimming is good), Participle (a running train)।",
+    "Number ও Gender-এর বিশেষ রূপ: phenomenon-phenomena, criterion-criteria; fox-vixen, drake-duck।",
+    "Appropriate preposition: senior to, junior to, prefer to, superior to।"
+  ],
+  "study_md": null,
+  "questions": [
+    {
+      "id": "en-gr-01-q01",
+      "options": [
+        "adverb",
+        "adjective",
+        "noun",
+        "verb"
+      ],
+      "answer": 0,
+      "explanation": "It modifies the verb 'runs', so it is an adverb.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "In 'He runs fast', the word 'fast' is a/an—"
+    },
+    {
+      "id": "en-gr-01-q02",
+      "options": [
+        "phenomena",
+        "phenomenon",
+        "phenomenas",
+        "phenomenons"
+      ],
+      "answer": 0,
+      "explanation": "The Greek-origin plural is 'phenomena'.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "What is the plural of 'phenomenon'?"
+    },
+    {
+      "id": "en-gr-01-q03",
+      "options": [
+        "vixess",
+        "doe",
+        "foxess",
+        "vixen"
+      ],
+      "answer": 3,
+      "explanation": "The female fox is a vixen.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "What is the feminine of 'fox'?"
+    },
+    {
+      "id": "en-gr-01-q04",
+      "options": [
+        "finite verb",
+        "participle",
+        "gerund",
+        "infinitive"
+      ],
+      "answer": 2,
+      "explanation": "A verb+ing working as a noun is a gerund.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "In 'Swimming is good exercise', 'Swimming' is a—"
+    },
+    {
+      "id": "en-gr-01-q05",
+      "options": [
+        "from",
+        "to",
+        "than",
+        "of"
+      ],
+      "answer": 1,
+      "explanation": "'Senior', 'junior', 'superior' take the preposition 'to'.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "He is senior ___ me."
+    }
+  ]
+}

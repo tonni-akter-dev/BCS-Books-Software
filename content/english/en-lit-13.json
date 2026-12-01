@@ -1,0 +1,71 @@
+{
+  "topic_id": "en-lit-13",
+  "subject": "ইংরেজি",
+  "section": "Literature",
+  "topic": "বিবিধ",
+  "title": "Literary Terms ও Quotations",
+  "note": [
+    "Alliteration: শব্দের শুরুতে একই ব্যঞ্জনধ্বনির পুনরাবৃত্তি ('Peter Piper picked...')।",
+    "Elegy: শোকগাথা; Ode: কোনো বিষয়কে সম্বোধন করে গম্ভীর গীতিকবিতা; Sonnet: ১৪ লাইনের কবিতা।",
+    "Aside: নাটকে চরিত্রের এমন সংলাপ যা দর্শক শোনে কিন্তু অন্য চরিত্ররা শোনে না।"
+  ],
+  "study_md": null,
+  "questions": [
+    {
+      "id": "en-lit-13-q01",
+      "options": [
+        "metaphor",
+        "assonance",
+        "alliteration",
+        "irony"
+      ],
+      "answer": 2,
+      "explanation": "That is alliteration.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "Repetition of the same initial consonant sound in nearby words is called—"
+    },
+    {
+      "id": "en-lit-13-q02",
+      "options": [
+        "14",
+        "16",
+        "12",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "A sonnet has 14 lines.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "A sonnet has how many lines?"
+    },
+    {
+      "id": "en-lit-13-q03",
+      "options": [
+        "mourning",
+        "celebration",
+        "adventure",
+        "satire"
+      ],
+      "answer": 0,
+      "explanation": "An elegy laments someone's death.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "An elegy is a poem of—"
+    },
+    {
+      "id": "en-lit-13-q04",
+      "options": [
+        "soliloquy",
+        "monologue",
+        "chorus",
+        "aside"
+      ],
+      "answer": 3,
+      "explanation": "That is an aside.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "A speech in a play heard by the audience but not by other characters is—"
+    }
+  ]
+}

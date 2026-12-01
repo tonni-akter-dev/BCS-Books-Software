@@ -1,0 +1,86 @@
+{
+  "topic_id": "en-lit-05",
+  "subject": "ইংরেজি",
+  "section": "Literature",
+  "topic": "Neoclassical / Augustan (১৮শ শতক)",
+  "title": "Pope, Swift, Johnson, Gray ও ঔপন্যাসিকেরা",
+  "note": [
+    "Alexander Pope: The Rape of the Lock, An Essay on Man, The Dunciad।",
+    "Jonathan Swift: Gulliver's Travels, A Modest Proposal।",
+    "Samuel Johnson: A Dictionary of the English Language (১৭৫৫); Thomas Gray: Elegy Written in a Country Churchyard।",
+    "Daniel Defoe: Robinson Crusoe; Samuel Richardson: Pamela; Henry Fielding: Tom Jones; Oliver Goldsmith: She Stoops to Conquer।"
+  ],
+  "study_md": null,
+  "questions": [
+    {
+      "id": "en-lit-05-q01",
+      "options": [
+        "Daniel Defoe",
+        "Jonathan Swift",
+        "Alexander Pope",
+        "Henry Fielding"
+      ],
+      "answer": 1,
+      "explanation": "Jonathan Swift wrote Gulliver's Travels.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Gulliver's Travels' was written by—"
+    },
+    {
+      "id": "en-lit-05-q02",
+      "options": [
+        "John Dryden",
+        "Samuel Johnson",
+        "Alexander Pope",
+        "Thomas Gray"
+      ],
+      "answer": 2,
+      "explanation": "Alexander Pope wrote this mock-epic.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'The Rape of the Lock' is written by—"
+    },
+    {
+      "id": "en-lit-05-q03",
+      "options": [
+        "Joseph Addison",
+        "Jonathan Swift",
+        "Noah Webster",
+        "Samuel Johnson"
+      ],
+      "answer": 3,
+      "explanation": "Samuel Johnson compiled it.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'A Dictionary of the English Language' (1755) was compiled by—"
+    },
+    {
+      "id": "en-lit-05-q04",
+      "options": [
+        "William Collins",
+        "Alexander Pope",
+        "Oliver Goldsmith",
+        "Thomas Gray"
+      ],
+      "answer": 3,
+      "explanation": "Thomas Gray wrote this elegy.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Elegy Written in a Country Churchyard' is by—"
+    },
+    {
+      "id": "en-lit-05-q05",
+      "options": [
+        "Daniel Defoe",
+        "Henry Fielding",
+        "Jonathan Swift",
+        "Samuel Richardson"
+      ],
+      "answer": 0,
+      "explanation": "Daniel Defoe wrote Robinson Crusoe.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Robinson Crusoe' was written by—"
+    }
+  ]
+}

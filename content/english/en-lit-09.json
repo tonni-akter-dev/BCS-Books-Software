@@ -1,0 +1,85 @@
+{
+  "topic_id": "en-lit-09",
+  "subject": "ইংরেজি",
+  "section": "Literature",
+  "topic": "Victorian (১৮৩২–১৯০১)",
+  "title": "ঔপন্যাসিক",
+  "note": [
+    "Charles Dickens: Oliver Twist, David Copperfield, A Tale of Two Cities, Great Expectations, Hard Times।",
+    "Thomas Hardy: Tess of the d'Urbervilles, Far from the Madding Crowd, Jude the Obscure।",
+    "Charlotte Brontë: Jane Eyre; Emily Brontë: Wuthering Heights; George Eliot: Middlemarch, Silas Marner।"
+  ],
+  "study_md": null,
+  "questions": [
+    {
+      "id": "en-lit-09-q01",
+      "options": [
+        "Charles Dickens",
+        "George Eliot",
+        "Thomas Hardy",
+        "W.M. Thackeray"
+      ],
+      "answer": 0,
+      "explanation": "Charles Dickens wrote Oliver Twist.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Oliver Twist' was written by—"
+    },
+    {
+      "id": "en-lit-09-q02",
+      "options": [
+        "D.H. Lawrence",
+        "Charles Dickens",
+        "Thomas Hardy",
+        "Jane Austen"
+      ],
+      "answer": 2,
+      "explanation": "Thomas Hardy wrote it.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Tess of the d'Urbervilles' is a novel by—"
+    },
+    {
+      "id": "en-lit-09-q03",
+      "options": [
+        "Anne Brontë",
+        "George Eliot",
+        "Charlotte Brontë",
+        "Emily Brontë"
+      ],
+      "answer": 3,
+      "explanation": "Emily Brontë wrote Wuthering Heights.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Wuthering Heights' was written by—"
+    },
+    {
+      "id": "en-lit-09-q04",
+      "options": [
+        "Charlotte Brontë",
+        "Jane Austen",
+        "Emily Brontë",
+        "Virginia Woolf"
+      ],
+      "answer": 0,
+      "explanation": "Charlotte Brontë wrote Jane Eyre.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Jane Eyre' was written by—"
+    },
+    {
+      "id": "en-lit-09-q05",
+      "options": [
+        "Dublin and London",
+        "London and Rome",
+        "Paris and Venice",
+        "London and Paris"
+      ],
+      "answer": 3,
+      "explanation": "Dickens set it in London and Paris during the French Revolution.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'A Tale of Two Cities' is set in—"
+    }
+  ]
+}

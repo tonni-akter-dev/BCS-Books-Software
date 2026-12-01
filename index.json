@@ -1,0 +1,1418 @@
+{
+  "title": "বিসিএস প্রিলিমিনারি প্রস্তুতি কনটেন্ট",
+  "version": 8,
+  "mark_distribution_note": "৫০তম বিসিএস থেকে প্রযোজ্য মানবণ্টন, মোট ২০০",
+  "math_format": "study_md ও explanation-এ Markdown; গাণিতিক রাশি $...$ ও $$...$$ (LaTeX) আকারে",
+  "subjects": [
+    {
+      "subject": "বাংলা",
+      "slug": "bangla",
+      "prelim_marks": 30,
+      "topics": [
+        {
+          "topic_id": "bn-gr-01",
+          "section": "ব্যাকরণ",
+          "topic": "ভাষা ও ধ্বনিতত্ত্ব",
+          "title": "বাংলা ভাষার উদ্ভব ও বিকাশ",
+          "file": "content/bangla/bn-gr-01.json",
+          "notes": "notes/bangla/bn-gr-01.md",
+          "has_detailed_study": true,
+          "question_count": 63
+        },
+        {
+          "topic_id": "bn-gr-02",
+          "section": "ব্যাকরণ",
+          "topic": "ভাষা ও ধ্বনিতত্ত্ব",
+          "title": "ধ্বনি, বর্ণ ও ধ্বনি পরিবর্তন",
+          "file": "content/bangla/bn-gr-02.json",
+          "notes": "notes/bangla/bn-gr-02.md",
+          "has_detailed_study": true,
+          "question_count": 78
+        },
+        {
+          "topic_id": "bn-gr-03",
+          "section": "ব্যাকরণ",
+          "topic": "ভাষা ও ধ্বনিতত্ত্ব",
+          "title": "সন্ধি",
+          "file": "content/bangla/bn-gr-03.json",
+          "notes": "notes/bangla/bn-gr-03.md",
+          "has_detailed_study": true,
+          "question_count": 94
+        },
+        {
+          "topic_id": "bn-gr-04",
+          "section": "ব্যাকরণ",
+          "topic": "রূপতত্ত্ব",
+          "title": "শব্দ ও শব্দের শ্রেণিবিভাগ",
+          "file": "content/bangla/bn-gr-04.json",
+          "notes": "notes/bangla/bn-gr-04.md",
+          "has_detailed_study": true,
+          "question_count": 71
+        },
+        {
+          "topic_id": "bn-gr-05",
+          "section": "ব্যাকরণ",
+          "topic": "রূপতত্ত্ব",
+          "title": "সমাস",
+          "file": "content/bangla/bn-gr-05.json",
+          "notes": "notes/bangla/bn-gr-05.md",
+          "has_detailed_study": false,
+          "question_count": 6
+        },
+        {
+          "topic_id": "bn-gr-06",
+          "section": "ব্যাকরণ",
+          "topic": "রূপতত্ত্ব",
+          "title": "প্রত্যয় ও উপসর্গ",
+          "file": "content/bangla/bn-gr-06.json",
+          "notes": "notes/bangla/bn-gr-06.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bn-gr-07",
+          "section": "ব্যাকরণ",
+          "topic": "রূপতত্ত্ব",
+          "title": "পদ প্রকরণ",
+          "file": "content/bangla/bn-gr-07.json",
+          "notes": "notes/bangla/bn-gr-07.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bn-gr-08",
+          "section": "ব্যাকরণ",
+          "topic": "রূপতত্ত্ব",
+          "title": "কারক, বিভক্তি, বচন ও লিঙ্গ",
+          "file": "content/bangla/bn-gr-08.json",
+          "notes": "notes/bangla/bn-gr-08.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bn-gr-09",
+          "section": "ব্যাকরণ",
+          "topic": "বাক্যতত্ত্ব",
+          "title": "বাক্য",
+          "file": "content/bangla/bn-gr-09.json",
+          "notes": "notes/bangla/bn-gr-09.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bn-gr-10",
+          "section": "ব্যাকরণ",
+          "topic": "শুদ্ধ প্রয়োগ",
+          "title": "বানান, বাক্যশুদ্ধি ও প্রয়োগ-অপপ্রয়োগ",
+          "file": "content/bangla/bn-gr-10.json",
+          "notes": "notes/bangla/bn-gr-10.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bn-gr-11",
+          "section": "ব্যাকরণ",
+          "topic": "শব্দভান্ডার",
+          "title": "সমার্থক, বিপরীতার্থক, পরিভাষা, এক কথায় প্রকাশ, বাগধারা",
+          "file": "content/bangla/bn-gr-11.json",
+          "notes": "notes/bangla/bn-gr-11.md",
+          "has_detailed_study": false,
+          "question_count": 6
+        },
+        {
+          "topic_id": "bn-lit-01",
+          "section": "সাহিত্য",
+          "topic": "যুগ বিভাগ",
+          "title": "বাংলা সাহিত্যের যুগ বিভাজন",
+          "file": "content/bangla/bn-lit-01.json",
+          "notes": "notes/bangla/bn-lit-01.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bn-lit-02",
+          "section": "সাহিত্য",
+          "topic": "প্রাচীন যুগ",
+          "title": "চর্যাপদ পরিচিতি",
+          "file": "content/bangla/bn-lit-02.json",
+          "notes": "notes/bangla/bn-lit-02.md",
+          "has_detailed_study": false,
+          "question_count": 6
+        },
+        {
+          "topic_id": "bn-lit-03",
+          "section": "সাহিত্য",
+          "topic": "প্রাচীন যুগ",
+          "title": "চর্যাপদের নামকরণ",
+          "file": "content/bangla/bn-lit-03.json",
+          "notes": "notes/bangla/bn-lit-03.md",
+          "has_detailed_study": false,
+          "question_count": 3
+        },
+        {
+          "topic_id": "bn-lit-04",
+          "section": "সাহিত্য",
+          "topic": "প্রাচীন যুগ",
+          "title": "চর্যাপদের পদকর্তা",
+          "file": "content/bangla/bn-lit-04.json",
+          "notes": "notes/bangla/bn-lit-04.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bn-lit-05",
+          "section": "সাহিত্য",
+          "topic": "প্রাচীন যুগ",
+          "title": "চর্যাপদের প্রবাদ ও বিষয়ক গ্রন্থ",
+          "file": "content/bangla/bn-lit-05.json",
+          "notes": "notes/bangla/bn-lit-05.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bn-lit-06",
+          "section": "সাহিত্য",
+          "topic": "প্রাচীন যুগ",
+          "title": "ডাক ও খনার বচন",
+          "file": "content/bangla/bn-lit-06.json",
+          "notes": "notes/bangla/bn-lit-06.md",
+          "has_detailed_study": false,
+          "question_count": 3
+        },
+        {
+          "topic_id": "bn-lit-07",
+          "section": "সাহিত্য",
+          "topic": "অন্ধকার যুগ",
+          "title": "অন্ধকার যুগের নিদর্শন",
+          "file": "content/bangla/bn-lit-07.json",
+          "notes": "notes/bangla/bn-lit-07.md",
+          "has_detailed_study": false,
+          "question_count": 3
+        },
+        {
+          "topic_id": "bn-lit-08",
+          "section": "সাহিত্য",
+          "topic": "মধ্যযুগ",
+          "title": "শ্রীকৃষ্ণকীর্তন",
+          "file": "content/bangla/bn-lit-08.json",
+          "notes": "notes/bangla/bn-lit-08.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bn-lit-09",
+          "section": "সাহিত্য",
+          "topic": "মধ্যযুগ",
+          "title": "বৈষ্ণব পদাবলি",
+          "file": "content/bangla/bn-lit-09.json",
+          "notes": "notes/bangla/bn-lit-09.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bn-lit-10",
+          "section": "সাহিত্য",
+          "topic": "মধ্যযুগ",
+          "title": "মঙ্গলকাব্য",
+          "file": "content/bangla/bn-lit-10.json",
+          "notes": "notes/bangla/bn-lit-10.md",
+          "has_detailed_study": false,
+          "question_count": 6
+        },
+        {
+          "topic_id": "bn-lit-11",
+          "section": "সাহিত্য",
+          "topic": "মধ্যযুগ",
+          "title": "অনুবাদ সাহিত্য",
+          "file": "content/bangla/bn-lit-11.json",
+          "notes": "notes/bangla/bn-lit-11.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bn-lit-12",
+          "section": "সাহিত্য",
+          "topic": "মধ্যযুগ",
+          "title": "জীবনী সাহিত্য",
+          "file": "content/bangla/bn-lit-12.json",
+          "notes": "notes/bangla/bn-lit-12.md",
+          "has_detailed_study": false,
+          "question_count": 3
+        },
+        {
+          "topic_id": "bn-lit-13",
+          "section": "সাহিত্য",
+          "topic": "মধ্যযুগ",
+          "title": "রোমান্টিক প্রণয়োপাখ্যান",
+          "file": "content/bangla/bn-lit-13.json",
+          "notes": "notes/bangla/bn-lit-13.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bn-lit-14",
+          "section": "সাহিত্য",
+          "topic": "মধ্যযুগ",
+          "title": "আরাকান রাজসভা",
+          "file": "content/bangla/bn-lit-14.json",
+          "notes": "notes/bangla/bn-lit-14.md",
+          "has_detailed_study": false,
+          "question_count": 3
+        },
+        {
+          "topic_id": "bn-lit-15",
+          "section": "সাহিত্য",
+          "topic": "মধ্যযুগ",
+          "title": "শাক্ত পদাবলি ও যুগসন্ধি",
+          "file": "content/bangla/bn-lit-15.json",
+          "notes": "notes/bangla/bn-lit-15.md",
+          "has_detailed_study": false,
+          "question_count": 3
+        },
+        {
+          "topic_id": "bn-lit-16",
+          "section": "সাহিত্য",
+          "topic": "লোকসাহিত্য",
+          "title": "গীতিকা, বাউল, কবিগান, পুঁথি",
+          "file": "content/bangla/bn-lit-16.json",
+          "notes": "notes/bangla/bn-lit-16.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bn-lit-17",
+          "section": "সাহিত্য",
+          "topic": "আধুনিক যুগ: গদ্যের সূচনা",
+          "title": "ফোর্ট উইলিয়াম কলেজ ও রামমোহন",
+          "file": "content/bangla/bn-lit-17.json",
+          "notes": "notes/bangla/bn-lit-17.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bn-lit-18",
+          "section": "সাহিত্য",
+          "topic": "আধুনিক যুগ: প্রধান লেখক",
+          "title": "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+          "file": "content/bangla/bn-lit-18.json",
+          "notes": "notes/bangla/bn-lit-18.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bn-lit-19",
+          "section": "সাহিত্য",
+          "topic": "আধুনিক যুগ: প্রধান লেখক",
+          "title": "প্যারীচাঁদ মিত্র ও কালীপ্রসন্ন সিংহ",
+          "file": "content/bangla/bn-lit-19.json",
+          "notes": "notes/bangla/bn-lit-19.md",
+          "has_detailed_study": false,
+          "question_count": 3
+        },
+        {
+          "topic_id": "bn-lit-20",
+          "section": "সাহিত্য",
+          "topic": "আধুনিক যুগ: প্রধান লেখক",
+          "title": "মাইকেল মধুসূদন দত্ত",
+          "file": "content/bangla/bn-lit-20.json",
+          "notes": "notes/bangla/bn-lit-20.md",
+          "has_detailed_study": false,
+          "question_count": 6
+        },
+        {
+          "topic_id": "bn-lit-21",
+          "section": "সাহিত্য",
+          "topic": "আধুনিক যুগ: প্রধান লেখক",
+          "title": "দীনবন্ধু মিত্র",
+          "file": "content/bangla/bn-lit-21.json",
+          "notes": "notes/bangla/bn-lit-21.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bn-lit-22",
+          "section": "সাহিত্য",
+          "topic": "আধুনিক যুগ: প্রধান লেখক",
+          "title": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+          "file": "content/bangla/bn-lit-22.json",
+          "notes": "notes/bangla/bn-lit-22.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bn-lit-23",
+          "section": "সাহিত্য",
+          "topic": "আধুনিক যুগ: প্রধান লেখক",
+          "title": "মীর মশাররফ হোসেন",
+          "file": "content/bangla/bn-lit-23.json",
+          "notes": "notes/bangla/bn-lit-23.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bn-lit-24",
+          "section": "সাহিত্য",
+          "topic": "আধুনিক যুগ: প্রধান লেখক",
+          "title": "রবীন্দ্রনাথ ঠাকুর: কাব্য",
+          "file": "content/bangla/bn-lit-24.json",
+          "notes": "notes/bangla/bn-lit-24.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bn-lit-25",
+          "section": "সাহিত্য",
+          "topic": "আধুনিক যুগ: প্রধান লেখক",
+          "title": "রবীন্দ্রনাথ ঠাকুর: উপন্যাস ও নাটক",
+          "file": "content/bangla/bn-lit-25.json",
+          "notes": "notes/bangla/bn-lit-25.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bn-lit-26",
+          "section": "সাহিত্য",
+          "topic": "আধুনিক যুগ: প্রধান লেখক",
+          "title": "রবীন্দ্রনাথ ঠাকুর: ছোটগল্প ও প্রবন্ধ",
+          "file": "content/bangla/bn-lit-26.json",
+          "notes": "notes/bangla/bn-lit-26.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bn-lit-27",
+          "section": "সাহিত্য",
+          "topic": "আধুনিক যুগ: প্রধান লেখক",
+          "title": "প্রমথ চৌধুরী",
+          "file": "content/bangla/bn-lit-27.json",
+          "notes": "notes/bangla/bn-lit-27.md",
+          "has_detailed_study": false,
+          "question_count": 3
+        },
+        {
+          "topic_id": "bn-lit-28",
+          "section": "সাহিত্য",
+          "topic": "আধুনিক যুগ: প্রধান লেখক",
+          "title": "শরৎচন্দ্র চট্টোপাধ্যায়",
+          "file": "content/bangla/bn-lit-28.json",
+          "notes": "notes/bangla/bn-lit-28.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bn-lit-29",
+          "section": "সাহিত্য",
+          "topic": "আধুনিক যুগ: প্রধান লেখক",
+          "title": "কাজী নজরুল ইসলাম",
+          "file": "content/bangla/bn-lit-29.json",
+          "notes": "notes/bangla/bn-lit-29.md",
+          "has_detailed_study": false,
+          "question_count": 6
+        },
+        {
+          "topic_id": "bn-lit-30",
+          "section": "সাহিত্য",
+          "topic": "আধুনিক যুগ: প্রধান লেখক",
+          "title": "জসীমউদ্দীন",
+          "file": "content/bangla/bn-lit-30.json",
+          "notes": "notes/bangla/bn-lit-30.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bn-lit-31",
+          "section": "সাহিত্য",
+          "topic": "আধুনিক যুগ: তিরিশের কবি",
+          "title": "পঞ্চপাণ্ডব",
+          "file": "content/bangla/bn-lit-31.json",
+          "notes": "notes/bangla/bn-lit-31.md",
+          "has_detailed_study": false,
+          "question_count": 3
+        },
+        {
+          "topic_id": "bn-lit-32",
+          "section": "সাহিত্য",
+          "topic": "আধুনিক যুগ: তিরিশের কবি",
+          "title": "জীবনানন্দ দাশ",
+          "file": "content/bangla/bn-lit-32.json",
+          "notes": "notes/bangla/bn-lit-32.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bn-lit-33",
+          "section": "সাহিত্য",
+          "topic": "আধুনিক যুগ: অন্যান্য লেখক",
+          "title": "কবি",
+          "file": "content/bangla/bn-lit-33.json",
+          "notes": "notes/bangla/bn-lit-33.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bn-lit-34",
+          "section": "সাহিত্য",
+          "topic": "আধুনিক যুগ: অন্যান্য লেখক",
+          "title": "কথাসাহিত্যিক",
+          "file": "content/bangla/bn-lit-34.json",
+          "notes": "notes/bangla/bn-lit-34.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bn-lit-35",
+          "section": "সাহিত্য",
+          "topic": "আধুনিক যুগ: অন্যান্য লেখক",
+          "title": "বেগম রোকেয়া",
+          "file": "content/bangla/bn-lit-35.json",
+          "notes": "notes/bangla/bn-lit-35.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bn-lit-36",
+          "section": "সাহিত্য",
+          "topic": "বাংলাদেশের সাহিত্য",
+          "title": "কবি",
+          "file": "content/bangla/bn-lit-36.json",
+          "notes": "notes/bangla/bn-lit-36.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bn-lit-37",
+          "section": "সাহিত্য",
+          "topic": "বাংলাদেশের সাহিত্য",
+          "title": "নাট্যকার ও কথাসাহিত্যিক",
+          "file": "content/bangla/bn-lit-37.json",
+          "notes": "notes/bangla/bn-lit-37.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bn-lit-38",
+          "section": "সাহিত্য",
+          "topic": "ভাষা আন্দোলন ও মুক্তিযুদ্ধ",
+          "title": "ভাষা আন্দোলনভিত্তিক সাহিত্য",
+          "file": "content/bangla/bn-lit-38.json",
+          "notes": "notes/bangla/bn-lit-38.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bn-lit-39",
+          "section": "সাহিত্য",
+          "topic": "ভাষা আন্দোলন ও মুক্তিযুদ্ধ",
+          "title": "মুক্তিযুদ্ধভিত্তিক সাহিত্য",
+          "file": "content/bangla/bn-lit-39.json",
+          "notes": "notes/bangla/bn-lit-39.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bn-lit-40",
+          "section": "সাহিত্য",
+          "topic": "বিবিধ",
+          "title": "সাময়িক পত্র ও সম্পাদক",
+          "file": "content/bangla/bn-lit-40.json",
+          "notes": "notes/bangla/bn-lit-40.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bn-lit-41",
+          "section": "সাহিত্য",
+          "topic": "বিবিধ",
+          "title": "ছদ্মনাম ও উপাধি",
+          "file": "content/bangla/bn-lit-41.json",
+          "notes": "notes/bangla/bn-lit-41.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bn-lit-42",
+          "section": "সাহিত্য",
+          "topic": "বিবিধ",
+          "title": "বিখ্যাত উক্তি, চরিত্র ও 'প্রথম'",
+          "file": "content/bangla/bn-lit-42.json",
+          "notes": "notes/bangla/bn-lit-42.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        }
+      ]
+    },
+    {
+      "subject": "ইংরেজি",
+      "slug": "english",
+      "prelim_marks": 30,
+      "topics": [
+        {
+          "topic_id": "en-gr-01",
+          "section": "Grammar",
+          "topic": "Parts of Speech",
+          "title": "Noun, Pronoun, Adjective, Verb, Adverb, Preposition, Conjunction",
+          "file": "content/english/en-gr-01.json",
+          "notes": "notes/english/en-gr-01.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "en-gr-02",
+          "section": "Grammar",
+          "topic": "Sentence",
+          "title": "Tense, Voice, Narration, Transformation",
+          "file": "content/english/en-gr-02.json",
+          "notes": "notes/english/en-gr-02.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "en-gr-03",
+          "section": "Grammar",
+          "topic": "Clause ও Correction",
+          "title": "Clauses, Error Detection",
+          "file": "content/english/en-gr-03.json",
+          "notes": "notes/english/en-gr-03.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "en-gr-04",
+          "section": "Grammar",
+          "topic": "Vocabulary",
+          "title": "Words, Idioms ও Phrases",
+          "file": "content/english/en-gr-04.json",
+          "notes": "notes/english/en-gr-04.md",
+          "has_detailed_study": false,
+          "question_count": 6
+        },
+        {
+          "topic_id": "en-gr-05",
+          "section": "Grammar",
+          "topic": "Composition",
+          "title": "Paragraph, Letter, Application, Translation",
+          "file": "content/english/en-gr-05.json",
+          "notes": "notes/english/en-gr-05.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "en-lit-01",
+          "section": "Literature",
+          "topic": "Old ও Middle English",
+          "title": "Old English (৪৫০–১০৬৬), Middle English (১০৬৬–১৫০০)",
+          "file": "content/english/en-lit-01.json",
+          "notes": "notes/english/en-lit-01.md",
+          "has_detailed_study": false,
+          "question_count": 3
+        },
+        {
+          "topic_id": "en-lit-02",
+          "section": "Literature",
+          "topic": "Renaissance / Elizabethan",
+          "title": "William Shakespeare",
+          "file": "content/english/en-lit-02.json",
+          "notes": "notes/english/en-lit-02.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "en-lit-03",
+          "section": "Literature",
+          "topic": "Renaissance / Elizabethan",
+          "title": "Marlowe, Spenser, Bacon, Ben Jonson, Donne",
+          "file": "content/english/en-lit-03.json",
+          "notes": "notes/english/en-lit-03.md",
+          "has_detailed_study": false,
+          "question_count": 6
+        },
+        {
+          "topic_id": "en-lit-04",
+          "section": "Literature",
+          "topic": "Puritan ও Restoration",
+          "title": "John Milton, Dryden, Bunyan",
+          "file": "content/english/en-lit-04.json",
+          "notes": "notes/english/en-lit-04.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "en-lit-05",
+          "section": "Literature",
+          "topic": "Neoclassical / Augustan (১৮শ শতক)",
+          "title": "Pope, Swift, Johnson, Gray ও ঔপন্যাসিকেরা",
+          "file": "content/english/en-lit-05.json",
+          "notes": "notes/english/en-lit-05.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "en-lit-06",
+          "section": "Literature",
+          "topic": "Romantic (১৭৯৮–১৮৩২)",
+          "title": "Wordsworth ও Coleridge",
+          "file": "content/english/en-lit-06.json",
+          "notes": "notes/english/en-lit-06.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "en-lit-07",
+          "section": "Literature",
+          "topic": "Romantic (১৭৯৮–১৮৩২)",
+          "title": "Byron, Shelley, Keats, Blake, Austen",
+          "file": "content/english/en-lit-07.json",
+          "notes": "notes/english/en-lit-07.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "en-lit-08",
+          "section": "Literature",
+          "topic": "Victorian (১৮৩২–১৯০১)",
+          "title": "কবি",
+          "file": "content/english/en-lit-08.json",
+          "notes": "notes/english/en-lit-08.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "en-lit-09",
+          "section": "Literature",
+          "topic": "Victorian (১৮৩২–১৯০১)",
+          "title": "ঔপন্যাসিক",
+          "file": "content/english/en-lit-09.json",
+          "notes": "notes/english/en-lit-09.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "en-lit-10",
+          "section": "Literature",
+          "topic": "Modern (২০শ শতক)",
+          "title": "নাট্যকার ও কবি",
+          "file": "content/english/en-lit-10.json",
+          "notes": "notes/english/en-lit-10.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "en-lit-11",
+          "section": "Literature",
+          "topic": "Modern (২০শ শতক)",
+          "title": "ঔপন্যাসিক ও গল্পকার",
+          "file": "content/english/en-lit-11.json",
+          "notes": "notes/english/en-lit-11.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "en-lit-12",
+          "section": "Literature",
+          "topic": "আমেরিকান ও অন্যান্য সাহিত্য",
+          "title": "আমেরিকান ও বিশ্বসাহিত্য",
+          "file": "content/english/en-lit-12.json",
+          "notes": "notes/english/en-lit-12.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "en-lit-13",
+          "section": "Literature",
+          "topic": "বিবিধ",
+          "title": "Literary Terms ও Quotations",
+          "file": "content/english/en-lit-13.json",
+          "notes": "notes/english/en-lit-13.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        }
+      ]
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "slug": "bangladesh",
+      "prelim_marks": 25,
+      "topics": [
+        {
+          "topic_id": "bd-01",
+          "section": "ইতিহাস",
+          "topic": "ইতিহাস: প্রাচীন যুগ",
+          "title": "প্রাচীন জনপদ ও রাজবংশ",
+          "file": "content/bangladesh/bd-01.json",
+          "notes": "notes/bangladesh/bd-01.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bd-02",
+          "section": "ইতিহাস",
+          "topic": "ইতিহাস: মধ্যযুগ",
+          "title": "সুলতানি ও মুঘল আমল",
+          "file": "content/bangladesh/bd-02.json",
+          "notes": "notes/bangladesh/bd-02.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bd-03",
+          "section": "ইতিহাস",
+          "topic": "ইতিহাস: ব্রিটিশ শাসন",
+          "title": "কোম্পানি শাসন থেকে দেশভাগ",
+          "file": "content/bangladesh/bd-03.json",
+          "notes": "notes/bangladesh/bd-03.md",
+          "has_detailed_study": false,
+          "question_count": 6
+        },
+        {
+          "topic_id": "bd-04",
+          "section": "ইতিহাস",
+          "topic": "ইতিহাস: ব্রিটিশ শাসন",
+          "title": "ব্রিটিশবিরোধী আন্দোলন",
+          "file": "content/bangladesh/bd-04.json",
+          "notes": "notes/bangladesh/bd-04.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bd-05",
+          "section": "ইতিহাস",
+          "topic": "ইতিহাস: পাকিস্তান আমল",
+          "title": "ভাষা আন্দোলন থেকে ১৯৭০",
+          "file": "content/bangladesh/bd-05.json",
+          "notes": "notes/bangladesh/bd-05.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bd-06",
+          "section": "ইতিহাস",
+          "topic": "মুক্তিযুদ্ধ",
+          "title": "মুক্তিযুদ্ধের ইতিহাস ও রণকৌশল",
+          "file": "content/bangladesh/bd-06.json",
+          "notes": "notes/bangladesh/bd-06.md",
+          "has_detailed_study": false,
+          "question_count": 6
+        },
+        {
+          "topic_id": "bd-07",
+          "section": "ইতিহাস",
+          "topic": "স্বাধীনতা-পরবর্তী ইতিহাস",
+          "title": "১৯৭২ থেকে বর্তমান",
+          "file": "content/bangladesh/bd-07.json",
+          "notes": "notes/bangladesh/bd-07.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bd-08",
+          "section": "সংবিধান",
+          "topic": "সংবিধান",
+          "title": "সংবিধানের গঠন ও সংশোধনী",
+          "file": "content/bangladesh/bd-08.json",
+          "notes": "notes/bangladesh/bd-08.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bd-09",
+          "section": "সরকার ও রাজনীতি",
+          "topic": "সরকার ও রাজনীতি",
+          "title": "সরকারের অঙ্গ ও শাসনব্যবস্থা",
+          "file": "content/bangladesh/bd-09.json",
+          "notes": "notes/bangladesh/bd-09.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bd-10",
+          "section": "অর্থনীতি",
+          "topic": "অর্থনীতি",
+          "title": "অর্থনীতি, কৃষি ও শিল্প",
+          "file": "content/bangladesh/bd-10.json",
+          "notes": "notes/bangladesh/bd-10.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "bd-11",
+          "section": "সমাজ ও সংস্কৃতি",
+          "topic": "জনসংখ্যা ও সংস্কৃতি",
+          "title": "জনশুমারি, নৃ-গোষ্ঠী ও জাতীয় প্রতীক",
+          "file": "content/bangladesh/bd-11.json",
+          "notes": "notes/bangladesh/bd-11.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "bd-12",
+          "section": "বিবিধ",
+          "topic": "জাতীয় অর্জন ও বিবিধ",
+          "title": "পুরস্কার, প্রতিষ্ঠান, খেলাধুলা",
+          "file": "content/bangladesh/bd-12.json",
+          "notes": "notes/bangladesh/bd-12.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        }
+      ]
+    },
+    {
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "slug": "international",
+      "prelim_marks": 25,
+      "topics": [
+        {
+          "topic_id": "intl-01",
+          "section": "বিশ্ব পরিচিতি",
+          "topic": "বিশ্ব পরিচিতি",
+          "title": "দেশ, রাজধানী, মুদ্রা ও পার্লামেন্ট",
+          "file": "content/international/intl-01.json",
+          "notes": "notes/international/intl-01.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "intl-02",
+          "section": "বিশ্ব ইতিহাস",
+          "topic": "বিশ্ব ইতিহাস",
+          "title": "প্রাচীন সভ্যতা ও বিশ্বযুদ্ধ",
+          "file": "content/international/intl-02.json",
+          "notes": "notes/international/intl-02.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "intl-03",
+          "section": "আন্তর্জাতিক সংগঠন",
+          "topic": "জাতিসংঘ",
+          "title": "জাতিসংঘ ও এর অঙ্গসংস্থা",
+          "file": "content/international/intl-03.json",
+          "notes": "notes/international/intl-03.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "intl-04",
+          "section": "আন্তর্জাতিক সংগঠন",
+          "topic": "আঞ্চলিক ও আন্তর্জাতিক সংগঠন",
+          "title": "রাজনৈতিক, সামরিক ও অর্থনৈতিক জোট",
+          "file": "content/international/intl-04.json",
+          "notes": "notes/international/intl-04.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "intl-05",
+          "section": "আন্তর্জাতিক সংগঠন",
+          "topic": "আর্থিক প্রতিষ্ঠান",
+          "title": "বৈশ্বিক আর্থিক প্রতিষ্ঠান",
+          "file": "content/international/intl-05.json",
+          "notes": "notes/international/intl-05.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "intl-06",
+          "section": "নিরাপত্তা ও ভূ-রাজনীতি",
+          "topic": "নিরাপত্তা ও ভূ-রাজনীতি",
+          "title": "আন্তর্জাতিক নিরাপত্তা ও রাষ্ট্রের ক্ষমতা",
+          "file": "content/international/intl-06.json",
+          "notes": "notes/international/intl-06.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "intl-07",
+          "section": "সমসাময়িক",
+          "topic": "সমসাময়িক ঘটনা",
+          "title": "চলমান সংঘাত ও সংকট",
+          "file": "content/international/intl-07.json",
+          "notes": "notes/international/intl-07.md",
+          "has_detailed_study": false,
+          "question_count": 3
+        },
+        {
+          "topic_id": "intl-08",
+          "section": "পরিবেশ",
+          "topic": "পরিবেশ ও কূটনীতি",
+          "title": "জলবায়ু চুক্তি ও সম্মেলন",
+          "file": "content/international/intl-08.json",
+          "notes": "notes/international/intl-08.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "intl-09",
+          "section": "বিবিধ",
+          "topic": "বিবিধ",
+          "title": "পুরস্কার ও আন্তর্জাতিক দিবস",
+          "file": "content/international/intl-09.json",
+          "notes": "notes/international/intl-09.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        }
+      ]
+    },
+    {
+      "subject": "ভূগোল, পরিবেশ ও দুর্যোগ",
+      "slug": "geography",
+      "prelim_marks": 10,
+      "topics": [
+        {
+          "topic_id": "geo-01",
+          "section": "বাংলাদেশ",
+          "topic": "বাংলাদেশের ভূগোল",
+          "title": "অবস্থান, সীমানা ও ভূপ্রকৃতি",
+          "file": "content/geography/geo-01.json",
+          "notes": "notes/geography/geo-01.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "geo-02",
+          "section": "বিশ্ব",
+          "topic": "বিশ্ব ভূগোল",
+          "title": "প্রাকৃতিক ভূগোল",
+          "file": "content/geography/geo-02.json",
+          "notes": "notes/geography/geo-02.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "geo-03",
+          "section": "পরিবেশ",
+          "topic": "পরিবেশ",
+          "title": "বাংলাদেশের পরিবেশ ও জীববৈচিত্র্য",
+          "file": "content/geography/geo-03.json",
+          "notes": "notes/geography/geo-03.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "geo-04",
+          "section": "জলবায়ু",
+          "topic": "জলবায়ু পরিবর্তন",
+          "title": "প্রভাব ও অভিযোজন",
+          "file": "content/geography/geo-04.json",
+          "notes": "notes/geography/geo-04.md",
+          "has_detailed_study": false,
+          "question_count": 3
+        },
+        {
+          "topic_id": "geo-05",
+          "section": "দুর্যোগ",
+          "topic": "দুর্যোগ ব্যবস্থাপনা",
+          "title": "দুর্যোগের ধরন ও ব্যবস্থাপনা",
+          "file": "content/geography/geo-05.json",
+          "notes": "notes/geography/geo-05.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        }
+      ]
+    },
+    {
+      "subject": "সাধারণ বিজ্ঞান",
+      "slug": "science",
+      "prelim_marks": 15,
+      "topics": [
+        {
+          "topic_id": "sci-01",
+          "section": "ভৌত বিজ্ঞান",
+          "topic": "ভৌত বিজ্ঞান",
+          "title": "পদার্থবিজ্ঞান",
+          "file": "content/science/sci-01.json",
+          "notes": "notes/science/sci-01.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "sci-02",
+          "section": "ভৌত বিজ্ঞান",
+          "topic": "ভৌত বিজ্ঞান",
+          "title": "রসায়ন",
+          "file": "content/science/sci-02.json",
+          "notes": "notes/science/sci-02.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "sci-03",
+          "section": "জীববিজ্ঞান",
+          "topic": "জীববিজ্ঞান",
+          "title": "উদ্ভিদ ও প্রাণী",
+          "file": "content/science/sci-03.json",
+          "notes": "notes/science/sci-03.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "sci-04",
+          "section": "জীববিজ্ঞান",
+          "topic": "জীববিজ্ঞান",
+          "title": "মানবদেহ, খাদ্য ও স্বাস্থ্য",
+          "file": "content/science/sci-04.json",
+          "notes": "notes/science/sci-04.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "sci-05",
+          "section": "আধুনিক বিজ্ঞান",
+          "topic": "আধুনিক বিজ্ঞান",
+          "title": "মহাকাশ, পৃথিবী ও প্রযুক্তি",
+          "file": "content/science/sci-05.json",
+          "notes": "notes/science/sci-05.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        }
+      ]
+    },
+    {
+      "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+      "slug": "ict",
+      "prelim_marks": 15,
+      "topics": [
+        {
+          "topic_id": "ict-01",
+          "section": "কম্পিউটার",
+          "topic": "কম্পিউটার",
+          "title": "হার্ডওয়্যার ও সফটওয়্যার",
+          "file": "content/ict/ict-01.json",
+          "notes": "notes/ict/ict-01.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "ict-02",
+          "section": "কম্পিউটার",
+          "topic": "কম্পিউটার",
+          "title": "ডাটাবেস ও নিরাপত্তা",
+          "file": "content/ict/ict-02.json",
+          "notes": "notes/ict/ict-02.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "ict-03",
+          "section": "তথ্যপ্রযুক্তি",
+          "topic": "তথ্যপ্রযুক্তি",
+          "title": "নেটওয়ার্ক ও ইন্টারনেট",
+          "file": "content/ict/ict-03.json",
+          "notes": "notes/ict/ict-03.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "ict-04",
+          "section": "তথ্যপ্রযুক্তি",
+          "topic": "তথ্যপ্রযুক্তি",
+          "title": "আধুনিক প্রযুক্তি ও প্রয়োগ",
+          "file": "content/ict/ict-04.json",
+          "notes": "notes/ict/ict-04.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        }
+      ]
+    },
+    {
+      "subject": "গাণিতিক যুক্তি",
+      "slug": "math",
+      "prelim_marks": 20,
+      "topics": [
+        {
+          "topic_id": "math-01",
+          "section": "পাটিগণিত",
+          "topic": "সংখ্যা",
+          "title": "সংখ্যা ও বিভাজ্যতা",
+          "file": "content/math/math-01.json",
+          "notes": "notes/math/math-01.md",
+          "has_detailed_study": true,
+          "question_count": 7
+        },
+        {
+          "topic_id": "math-02",
+          "section": "পাটিগণিত",
+          "topic": "সংখ্যা",
+          "title": "ল.সা.গু ও গ.সা.গু",
+          "file": "content/math/math-02.json",
+          "notes": "notes/math/math-02.md",
+          "has_detailed_study": true,
+          "question_count": 7
+        },
+        {
+          "topic_id": "math-03",
+          "section": "পাটিগণিত",
+          "topic": "সংখ্যা",
+          "title": "ভগ্নাংশ, দশমিক ও বর্গমূল",
+          "file": "content/math/math-03.json",
+          "notes": "notes/math/math-03.md",
+          "has_detailed_study": true,
+          "question_count": 6
+        },
+        {
+          "topic_id": "math-04",
+          "section": "পাটিগণিত",
+          "topic": "বাণিজ্যিক গণিত",
+          "title": "শতকরা",
+          "file": "content/math/math-04.json",
+          "notes": "notes/math/math-04.md",
+          "has_detailed_study": true,
+          "question_count": 6
+        },
+        {
+          "topic_id": "math-05",
+          "section": "পাটিগণিত",
+          "topic": "বাণিজ্যিক গণিত",
+          "title": "লাভ-ক্ষতি",
+          "file": "content/math/math-05.json",
+          "notes": "notes/math/math-05.md",
+          "has_detailed_study": true,
+          "question_count": 6
+        },
+        {
+          "topic_id": "math-06",
+          "section": "পাটিগণিত",
+          "topic": "বাণিজ্যিক গণিত",
+          "title": "সরল মুনাফা",
+          "file": "content/math/math-06.json",
+          "notes": "notes/math/math-06.md",
+          "has_detailed_study": true,
+          "question_count": 5
+        },
+        {
+          "topic_id": "math-07",
+          "section": "পাটিগণিত",
+          "topic": "বাণিজ্যিক গণিত",
+          "title": "চক্রবৃদ্ধি মুনাফা",
+          "file": "content/math/math-07.json",
+          "notes": "notes/math/math-07.md",
+          "has_detailed_study": true,
+          "question_count": 5
+        },
+        {
+          "topic_id": "math-08",
+          "section": "পাটিগণিত",
+          "topic": "বাণিজ্যিক গণিত",
+          "title": "অনুপাত, সমানুপাত ও অংশীদারি কারবার",
+          "file": "content/math/math-08.json",
+          "notes": "notes/math/math-08.md",
+          "has_detailed_study": true,
+          "question_count": 6
+        },
+        {
+          "topic_id": "math-09",
+          "section": "পাটিগণিত",
+          "topic": "বাণিজ্যিক গণিত",
+          "title": "গড়, বয়স ও মিশ্রণ",
+          "file": "content/math/math-09.json",
+          "notes": "notes/math/math-09.md",
+          "has_detailed_study": true,
+          "question_count": 6
+        },
+        {
+          "topic_id": "math-10",
+          "section": "পাটিগণিত",
+          "topic": "সময় ও কাজ",
+          "title": "সময় ও কাজ, নল ও চৌবাচ্চা",
+          "file": "content/math/math-10.json",
+          "notes": "notes/math/math-10.md",
+          "has_detailed_study": true,
+          "question_count": 5
+        },
+        {
+          "topic_id": "math-11",
+          "section": "পাটিগণিত",
+          "topic": "সময় ও কাজ",
+          "title": "সময়, দূরত্ব ও গতিবেগ",
+          "file": "content/math/math-11.json",
+          "notes": "notes/math/math-11.md",
+          "has_detailed_study": true,
+          "question_count": 6
+        },
+        {
+          "topic_id": "math-12",
+          "section": "বীজগণিত",
+          "topic": "বীজগণিত",
+          "title": "বীজগাণিতিক সূত্র ও উৎপাদক",
+          "file": "content/math/math-12.json",
+          "notes": "notes/math/math-12.md",
+          "has_detailed_study": true,
+          "question_count": 7
+        },
+        {
+          "topic_id": "math-13",
+          "section": "বীজগণিত",
+          "topic": "বীজগণিত",
+          "title": "সমীকরণ ও অসমতা",
+          "file": "content/math/math-13.json",
+          "notes": "notes/math/math-13.md",
+          "has_detailed_study": true,
+          "question_count": 6
+        },
+        {
+          "topic_id": "math-14",
+          "section": "বীজগণিত",
+          "topic": "বীজগণিত",
+          "title": "সূচক ও লগারিদম",
+          "file": "content/math/math-14.json",
+          "notes": "notes/math/math-14.md",
+          "has_detailed_study": true,
+          "question_count": 7
+        },
+        {
+          "topic_id": "math-15",
+          "section": "বীজগণিত",
+          "topic": "বীজগণিত",
+          "title": "অনুক্রম ও ধারা",
+          "file": "content/math/math-15.json",
+          "notes": "notes/math/math-15.md",
+          "has_detailed_study": true,
+          "question_count": 6
+        },
+        {
+          "topic_id": "math-16",
+          "section": "সেট ও গণনা",
+          "topic": "সেট",
+          "title": "সেট ও ভেনচিত্র",
+          "file": "content/math/math-16.json",
+          "notes": "notes/math/math-16.md",
+          "has_detailed_study": true,
+          "question_count": 6
+        },
+        {
+          "topic_id": "math-17",
+          "section": "সেট ও গণনা",
+          "topic": "গণনা",
+          "title": "বিন্যাস ও সমাবেশ",
+          "file": "content/math/math-17.json",
+          "notes": "notes/math/math-17.md",
+          "has_detailed_study": true,
+          "question_count": 7
+        },
+        {
+          "topic_id": "math-18",
+          "section": "সেট ও গণনা",
+          "topic": "গণনা",
+          "title": "সম্ভাবনা",
+          "file": "content/math/math-18.json",
+          "notes": "notes/math/math-18.md",
+          "has_detailed_study": true,
+          "question_count": 6
+        },
+        {
+          "topic_id": "math-19",
+          "section": "জ্যামিতি",
+          "topic": "জ্যামিতি",
+          "title": "রেখা, কোণ ও ত্রিভুজ",
+          "file": "content/math/math-19.json",
+          "notes": "notes/math/math-19.md",
+          "has_detailed_study": true,
+          "question_count": 7
+        },
+        {
+          "topic_id": "math-20",
+          "section": "জ্যামিতি",
+          "topic": "জ্যামিতি",
+          "title": "চতুর্ভুজ, বহুভুজ ও বৃত্ত",
+          "file": "content/math/math-20.json",
+          "notes": "notes/math/math-20.md",
+          "has_detailed_study": true,
+          "question_count": 6
+        },
+        {
+          "topic_id": "math-21",
+          "section": "জ্যামিতি",
+          "topic": "পরিমিতি",
+          "title": "ক্ষেত্রফল ও আয়তন",
+          "file": "content/math/math-21.json",
+          "notes": "notes/math/math-21.md",
+          "has_detailed_study": true,
+          "question_count": 7
+        },
+        {
+          "topic_id": "math-22",
+          "section": "জ্যামিতি",
+          "topic": "ত্রিকোণমিতি",
+          "title": "ত্রিকোণমিতি",
+          "file": "content/math/math-22.json",
+          "notes": "notes/math/math-22.md",
+          "has_detailed_study": true,
+          "question_count": 7
+        },
+        {
+          "topic_id": "math-23",
+          "section": "সেট ও গণনা",
+          "topic": "পরিসংখ্যান",
+          "title": "গড়, মধ্যক, প্রচুরক ও পরিসর",
+          "file": "content/math/math-23.json",
+          "notes": "notes/math/math-23.md",
+          "has_detailed_study": true,
+          "question_count": 6
+        }
+      ]
+    },
+    {
+      "subject": "মানসিক দক্ষতা",
+      "slug": "mental",
+      "prelim_marks": 15,
+      "topics": [
+        {
+          "topic_id": "mental-01",
+          "section": "যুক্তি",
+          "topic": "যুক্তি",
+          "title": "ভাষাগত ও যৌক্তিক বিচার",
+          "file": "content/mental/mental-01.json",
+          "notes": "notes/mental/mental-01.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        },
+        {
+          "topic_id": "mental-02",
+          "section": "দক্ষতা",
+          "topic": "দক্ষতা",
+          "title": "বানান, স্থানিক, যান্ত্রিক ও সংখ্যাগত",
+          "file": "content/mental/mental-02.json",
+          "notes": "notes/mental/mental-02.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        }
+      ]
+    },
+    {
+      "subject": "নৈতিকতা, মূল্যবোধ ও সুশাসন",
+      "slug": "ethics",
+      "prelim_marks": 15,
+      "topics": [
+        {
+          "topic_id": "ethics-01",
+          "section": "মূল্যবোধ",
+          "topic": "মূল্যবোধ",
+          "title": "সংজ্ঞা, প্রকারভেদ ও গুরুত্ব",
+          "file": "content/ethics/ethics-01.json",
+          "notes": "notes/ethics/ethics-01.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "ethics-02",
+          "section": "সুশাসন",
+          "topic": "সুশাসন",
+          "title": "সংজ্ঞা, উপাদান ও প্রতিষ্ঠার উপায়",
+          "file": "content/ethics/ethics-02.json",
+          "notes": "notes/ethics/ethics-02.md",
+          "has_detailed_study": false,
+          "question_count": 4
+        },
+        {
+          "topic_id": "ethics-03",
+          "section": "সুশাসন",
+          "topic": "সুশাসন",
+          "title": "প্রাতিষ্ঠানিক ব্যবস্থা",
+          "file": "content/ethics/ethics-03.json",
+          "notes": "notes/ethics/ethics-03.md",
+          "has_detailed_study": false,
+          "question_count": 5
+        }
+      ]
+    }
+  ]
+}

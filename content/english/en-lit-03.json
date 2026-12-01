@@ -1,0 +1,100 @@
+{
+  "topic_id": "en-lit-03",
+  "subject": "ইংরেজি",
+  "section": "Literature",
+  "topic": "Renaissance / Elizabethan",
+  "title": "Marlowe, Spenser, Bacon, Ben Jonson, Donne",
+  "note": [
+    "Christopher Marlowe: Doctor Faustus, Tamburlaine, The Jew of Malta, Hero and Leander।",
+    "Edmund Spenser: The Faerie Queene; তাঁকে 'Poet's poet' বলা হয়।",
+    "Francis Bacon: Essays; 'Father of English Essay'।",
+    "Ben Jonson: Every Man in His Humour, Volpone; John Donne: Metaphysical poet, Holy Sonnets।"
+  ],
+  "study_md": null,
+  "questions": [
+    {
+      "id": "en-lit-03-q01",
+      "options": [
+        "Thomas Kyd",
+        "Shakespeare",
+        "Christopher Marlowe",
+        "Ben Jonson"
+      ],
+      "answer": 2,
+      "explanation": "Christopher Marlowe wrote Doctor Faustus.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Doctor Faustus' was written by—"
+    },
+    {
+      "id": "en-lit-03-q02",
+      "options": [
+        "John Milton",
+        "Philip Sidney",
+        "Edmund Spenser",
+        "John Donne"
+      ],
+      "answer": 2,
+      "explanation": "Edmund Spenser wrote The Faerie Queene.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'The Faerie Queene' is written by—"
+    },
+    {
+      "id": "en-lit-03-q03",
+      "options": [
+        "Francis Bacon",
+        "Charles Lamb",
+        "Joseph Addison",
+        "Samuel Johnson"
+      ],
+      "answer": 0,
+      "explanation": "Francis Bacon is known as the Father of English Essay.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "Who is called the 'Father of English Essay'?"
+    },
+    {
+      "id": "en-lit-03-q04",
+      "options": [
+        "Marlowe",
+        "Ben Jonson",
+        "John Dryden",
+        "John Marston"
+      ],
+      "answer": 1,
+      "explanation": "Ben Jonson wrote this comedy.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Every Man in His Humour' is a drama by—"
+    },
+    {
+      "id": "en-lit-03-q05",
+      "options": [
+        "Christopher Marlowe",
+        "Ben Jonson",
+        "John Dryden",
+        "William Shakespeare"
+      ],
+      "answer": 0,
+      "explanation": "Christopher Marlowe wrote Hero and Leander.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Hero and Leander' is a poem written by—"
+    },
+    {
+      "id": "en-lit-03-q06",
+      "options": [
+        "Romantic poet",
+        "Victorian novelist",
+        "Restoration dramatist",
+        "Metaphysical poet"
+      ],
+      "answer": 3,
+      "explanation": "Donne is the leading Metaphysical poet.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "John Donne is best known as a—"
+    }
+  ]
+}

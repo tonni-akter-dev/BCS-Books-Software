@@ -1,0 +1,109 @@
+{
+  "topic_id": "math-22",
+  "subject": "গাণিতিক যুক্তি",
+  "section": "জ্যামিতি",
+  "topic": "ত্রিকোণমিতি",
+  "title": "ত্রিকোণমিতি",
+  "note": [],
+  "study_md": "## ত্রিকোণমিতিক অনুপাত\n\nসমকোণী ত্রিভুজে কোণ $\\theta$-এর সাপেক্ষে:\n\n$$\\sin\\theta = \\frac{\\text{লম্ব}}{\\text{অতিভুজ}}, \\qquad \\cos\\theta = \\frac{\\text{ভূমি}}{\\text{অতিভুজ}}, \\qquad \\tan\\theta = \\frac{\\text{লম্ব}}{\\text{ভূমি}}$$\n\n$$\\csc\\theta = \\frac{1}{\\sin\\theta}, \\qquad \\sec\\theta = \\frac{1}{\\cos\\theta}, \\qquad \\cot\\theta = \\frac{1}{\\tan\\theta}$$\n\n## আদর্শ কোণের মান (মুখস্থ রাখুন)\n\n| | $0°$ | $30°$ | $45°$ | $60°$ | $90°$ |\n|---|---|---|---|---|---|\n| $\\sin$ | $0$ | $\\frac{1}{2}$ | $\\frac{1}{\\sqrt{2}}$ | $\\frac{\\sqrt{3}}{2}$ | $1$ |\n| $\\cos$ | $1$ | $\\frac{\\sqrt{3}}{2}$ | $\\frac{1}{\\sqrt{2}}$ | $\\frac{1}{2}$ | $0$ |\n| $\\tan$ | $0$ | $\\frac{1}{\\sqrt{3}}$ | $1$ | $\\sqrt{3}$ | অসংজ্ঞায়িত |\n\n> **মনে রাখার কৌশল:** $\\sin$-এর মান $\\sqrt{\\frac{0}{4}}, \\sqrt{\\frac{1}{4}}, \\sqrt{\\frac{2}{4}}, \\sqrt{\\frac{3}{4}}, \\sqrt{\\frac{4}{4}}$; $\\cos$ ঠিক উল্টো ক্রমে।\n\n## অভেদ\n\n$$\\sin^2\\theta + \\cos^2\\theta = 1$$\n\n$$\\sec^2\\theta - \\tan^2\\theta = 1, \\qquad \\csc^2\\theta - \\cot^2\\theta = 1$$\n\n## উচ্চতা ও দূরত্ব\n\n**উন্নতি কোণ:** ভূমি থেকে ওপরের দিকে তাকালে চোখের রেখা ও অনুভূমিক রেখার কোণ।\n\nটাওয়ারের পাদদেশ থেকে $d$ দূরে উন্নতি কোণ $\\theta$ হলে টাওয়ারের উচ্চতা $h = d \\tan\\theta$।",
+  "questions": [
+    {
+      "id": "math-22-q01",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$\\frac{\\sqrt{3}}{2}$",
+        "১",
+        "$\\frac{1}{\\sqrt{2}}$"
+      ],
+      "answer": 0,
+      "explanation": "আদর্শ মান: $\\sin 30° = \\frac{1}{2}$",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "$\\sin 30°$-এর মান কত?"
+    },
+    {
+      "id": "math-22-q02",
+      "options": [
+        "$\\sqrt{3}$",
+        "০",
+        "১",
+        "$\\frac{1}{\\sqrt{3}}$"
+      ],
+      "answer": 2,
+      "explanation": "৪৫° কোণে লম্ব ও ভূমি সমান, তাই $\\tan 45° = 1$।",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "$\\tan 45°$-এর মান কত?"
+    },
+    {
+      "id": "math-22-q03",
+      "options": [
+        "$\\tan^2\\theta$",
+        "২",
+        "১",
+        "০"
+      ],
+      "answer": 2,
+      "explanation": "এটি মৌলিক অভেদ: $\\sin^2\\theta + \\cos^2\\theta = 1$",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "$\\sin^2\\theta + \\cos^2\\theta$ = কত?"
+    },
+    {
+      "id": "math-22-q04",
+      "options": [
+        "$\\frac{2}{5}$",
+        "$\\frac{5}{4}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{4}{5}$"
+      ],
+      "answer": 3,
+      "explanation": "$$\\cos\\theta = \\sqrt{1 - \\sin^2\\theta} = \\sqrt{1 - \\frac{9}{25}} = \\sqrt{\\frac{16}{25}} = \\frac{4}{5}$$\n\n(লম্ব ৩, অতিভুজ ৫ হলে ভূমি ৪: পিথাগোরীয় ত্রয়ী ৩-৪-৫)",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "$\\theta$ সূক্ষ্মকোণ এবং $\\sin\\theta = \\frac{3}{5}$ হলে $\\cos\\theta$ = কত?"
+    },
+    {
+      "id": "math-22-q05",
+      "options": [
+        "৪ মিটার",
+        "৬ মিটার",
+        "৮ মিটার",
+        "$4\\sqrt{3}$ মিটার"
+      ],
+      "answer": 2,
+      "explanation": "মই হলো অতিভুজ, দেয়াল থেকে দূরত্ব হলো ভূমি।\n\n$$\\cos 60° = \\frac{4}{L} \\Rightarrow \\frac{1}{2} = \\frac{4}{L} \\Rightarrow L = 8$$",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "একটি মই দেয়ালে হেলান দিয়ে ভূমির সাথে ৬০° কোণ উৎপন্ন করে। মইয়ের পাদদেশ দেয়াল থেকে ৪ মিটার দূরে হলে মইয়ের দৈর্ঘ্য কত?"
+    },
+    {
+      "id": "math-22-q06",
+      "options": [
+        "১০ মিটার",
+        "৪০ মিটার",
+        "$20\\sqrt{3}$ মিটার",
+        "২০ মিটার"
+      ],
+      "answer": 3,
+      "explanation": "$$h = d \\tan\\theta = 20 \\times \\tan 45° = 20 \\times 1 = 20$$",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "একটি টাওয়ারের পাদদেশ থেকে ২০ মিটার দূরের একটি বিন্দু থেকে টাওয়ারের শীর্ষের উন্নতি কোণ ৪৫°। টাওয়ারের উচ্চতা কত?"
+    },
+    {
+      "id": "math-22-q07",
+      "options": [
+        "৩০°",
+        "৯০°",
+        "৬০°",
+        "৪৫°"
+      ],
+      "answer": 2,
+      "explanation": "$$\\frac{\\pi}{3} \\times \\frac{180°}{\\pi} = 60°$$",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "$\\frac{\\pi}{3}$ রেডিয়ান = কত ডিগ্রি?"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "topic_id": "en-gr-02",
+  "subject": "ইংরেজি",
+  "section": "Grammar",
+  "topic": "Sentence",
+  "title": "Tense, Voice, Narration, Transformation",
+  "note": [
+    "Voice change: Active ↔ Passive; প্রশ্নবাচক 'Who' Passive-এ 'By whom' হয়।",
+    "Narration: reporting verb past হলে reported speech-এর tense পিছিয়ে যায় (am → was)।",
+    "Tag question: 'Let's...' এর tag 'shall we?'; negative statement এর tag positive।",
+    "Degree: 'No other boy is as tall as Rahim' = 'Rahim is the tallest boy'।"
+  ],
+  "study_md": null,
+  "questions": [
+    {
+      "id": "en-gr-02-q01",
+      "options": [
+        "Who was this done by him?",
+        "By whom was this done?",
+        "Who has done this?",
+        "By whom this was done?"
+      ],
+      "answer": 1,
+      "explanation": "'Who' becomes 'By whom' and the verb becomes 'was done'.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "Passive form of 'Who did this?' is—"
+    },
+    {
+      "id": "en-gr-02-q02",
+      "options": [
+        "He told that he is ill.",
+        "He said that I was ill.",
+        "He said that he is ill.",
+        "He said that he was ill."
+      ],
+      "answer": 3,
+      "explanation": "Past reporting verb shifts 'am' to 'was' and 'I' to 'he'.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "He said, \"I am ill.\" Indirect form:"
+    },
+    {
+      "id": "en-gr-02-q03",
+      "options": [
+        "shall we",
+        "don't we",
+        "will we",
+        "won't you"
+      ],
+      "answer": 0,
+      "explanation": "The tag for 'Let's' is 'shall we?'.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "Let's go for a walk, ___?"
+    },
+    {
+      "id": "en-gr-02-q04",
+      "options": [
+        "Rahim is the tallest boy in the class.",
+        "Rahim is taller than any boy.",
+        "Rahim is tallest boy.",
+        "Rahim is as tall as the class."
+      ],
+      "answer": 0,
+      "explanation": "Positive to superlative: 'Rahim is the tallest boy in the class.'",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "Superlative form of 'No other boy in the class is as tall as Rahim':"
+    },
+    {
+      "id": "en-gr-02-q05",
+      "options": [
+        "complex sentence",
+        "compound sentence",
+        "simple sentence",
+        "compound-complex sentence"
+      ],
+      "answer": 0,
+      "explanation": "It has a main clause and an 'if' subordinate clause.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'If you work hard, you will succeed' is a—"
+    }
+  ]
+}

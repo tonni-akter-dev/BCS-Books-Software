@@ -1,0 +1,86 @@
+{
+  "topic_id": "en-lit-02",
+  "subject": "ইংরেজি",
+  "section": "Literature",
+  "topic": "Renaissance / Elizabethan",
+  "title": "William Shakespeare",
+  "note": [
+    "জন্ম ১৫৬৪, Stratford-upon-Avon; ৩৭টির মতো নাটক ও ১৫৪টি sonnet লিখেছেন।",
+    "Tragedy: Hamlet, Macbeth, Othello, King Lear, Romeo and Juliet।",
+    "Comedy: As You Like It, Twelfth Night, The Merchant of Venice (Shylock), A Midsummer Night's Dream; Romance: The Tempest (Prospero)।",
+    "'To be or not to be, that is the question' — Hamlet।"
+  ],
+  "study_md": null,
+  "questions": [
+    {
+      "id": "en-lit-02-q01",
+      "options": [
+        "King Lear",
+        "Hamlet",
+        "Macbeth",
+        "Othello"
+      ],
+      "answer": 1,
+      "explanation": "It is Hamlet's famous soliloquy.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'To be or not to be, that is the question' is from—"
+    },
+    {
+      "id": "en-lit-02-q02",
+      "options": [
+        "100",
+        "144",
+        "184",
+        "154"
+      ],
+      "answer": 3,
+      "explanation": "Shakespeare wrote 154 sonnets.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "How many sonnets did Shakespeare write?"
+    },
+    {
+      "id": "en-lit-02-q03",
+      "options": [
+        "As You Like It",
+        "The Merchant of Venice",
+        "The Tempest",
+        "Othello"
+      ],
+      "answer": 1,
+      "explanation": "Shylock is the moneylender in The Merchant of Venice.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Shylock' is a character in—"
+    },
+    {
+      "id": "en-lit-02-q04",
+      "options": [
+        "Macbeth",
+        "Hamlet",
+        "Twelfth Night",
+        "The Tempest"
+      ],
+      "answer": 3,
+      "explanation": "Prospero is the central character of The Tempest.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Prospero' is a character in—"
+    },
+    {
+      "id": "en-lit-02-q05",
+      "options": [
+        "Canterbury",
+        "London",
+        "Stratford-upon-Avon",
+        "Oxford"
+      ],
+      "answer": 2,
+      "explanation": "He was born in Stratford-upon-Avon in 1564.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "Shakespeare was born in—"
+    }
+  ]
+}

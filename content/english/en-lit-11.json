@@ -1,0 +1,85 @@
+{
+  "topic_id": "en-lit-11",
+  "subject": "ইংরেজি",
+  "section": "Literature",
+  "topic": "Modern (২০শ শতক)",
+  "title": "ঔপন্যাসিক ও গল্পকার",
+  "note": [
+    "James Joyce: Ulysses, Dubliners; Virginia Woolf: Mrs Dalloway, To the Lighthouse; D.H. Lawrence: Sons and Lovers।",
+    "George Orwell: Animal Farm, Nineteen Eighty-Four, Burmese Days, The Road to Wigan Pier।",
+    "W. Somerset Maugham: Of Human Bondage; H.G. Wells: The Time Machine; E.M. Forster: A Passage to India।"
+  ],
+  "study_md": null,
+  "questions": [
+    {
+      "id": "en-lit-11-q01",
+      "options": [
+        "H.G. Wells",
+        "Aldous Huxley",
+        "Somerset Maugham",
+        "George Orwell"
+      ],
+      "answer": 3,
+      "explanation": "George Orwell wrote Animal Farm.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Animal Farm' was written by—"
+    },
+    {
+      "id": "en-lit-11-q02",
+      "options": [
+        "Somerset Maugham",
+        "D.H. Lawrence",
+        "Jane Austen",
+        "Charles Dickens"
+      ],
+      "answer": 0,
+      "explanation": "W. Somerset Maugham wrote it.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "Who is the author of 'Of Human Bondage'?"
+    },
+    {
+      "id": "en-lit-11-q03",
+      "options": [
+        "Arundhati Roy",
+        "George Orwell",
+        "Geoffrey Hill",
+        "George Eliot"
+      ],
+      "answer": 1,
+      "explanation": "Both are by George Orwell.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'The Road to Wigan Pier' and 'Burmese Days' are written by—"
+    },
+    {
+      "id": "en-lit-11-q04",
+      "options": [
+        "Salman Rushdie",
+        "Rudyard Kipling",
+        "E.M. Forster",
+        "Joseph Conrad"
+      ],
+      "answer": 2,
+      "explanation": "E.M. Forster wrote A Passage to India.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'A Passage to India' was written by—"
+    },
+    {
+      "id": "en-lit-11-q05",
+      "options": [
+        "Homer",
+        "Alfred Tennyson",
+        "James Joyce",
+        "Virginia Woolf"
+      ],
+      "answer": 2,
+      "explanation": "James Joyce wrote the novel Ulysses.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "The novel 'Ulysses' was written by—"
+    }
+  ]
+}

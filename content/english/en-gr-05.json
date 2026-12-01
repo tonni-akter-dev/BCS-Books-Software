@@ -1,0 +1,71 @@
+{
+  "topic_id": "en-gr-05",
+  "subject": "ইংরেজি",
+  "section": "Grammar",
+  "topic": "Composition",
+  "title": "Paragraph, Letter, Application, Translation",
+  "note": [
+    "Paragraph-এর প্রথম বাক্যকে সাধারণত topic sentence বলা হয়।",
+    "Formal letter বা application শেষ হয় 'Yours faithfully' দিয়ে; পরিচিত কাউকে লিখলে 'Yours sincerely'।",
+    "Proverb translation: বিপদে বন্ধুর পরিচয় = A friend in need is a friend indeed; অতি লোভে তাঁতি নষ্ট = Grasp all, lose all।"
+  ],
+  "study_md": null,
+  "questions": [
+    {
+      "id": "en-gr-05-q01",
+      "options": [
+        "supporting sentence",
+        "transition",
+        "topic sentence",
+        "concluding sentence"
+      ],
+      "answer": 2,
+      "explanation": "The topic sentence states the main idea, usually at the start.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "The sentence that states the main idea of a paragraph is the—"
+    },
+    {
+      "id": "en-gr-05-q02",
+      "options": [
+        "With love",
+        "Yours lovingly",
+        "Yours faithfully",
+        "Cheers"
+      ],
+      "answer": 2,
+      "explanation": "'Yours faithfully' is used in formal letters and applications.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "A formal application usually ends with—"
+    },
+    {
+      "id": "en-gr-05-q03",
+      "options": [
+        "A friend in need is a friend indeed.",
+        "Friends are found in danger.",
+        "Danger shows friends.",
+        "A friend is needed in danger."
+      ],
+      "answer": 0,
+      "explanation": "This is the standard English proverb.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'বিপদে বন্ধুর পরিচয়' এর সঠিক অনুবাদ কোনটি?"
+    },
+    {
+      "id": "en-gr-05-q04",
+      "options": [
+        "Too many cooks spoil the broth.",
+        "Greed is good.",
+        "Haste makes waste.",
+        "Grasp all, lose all."
+      ],
+      "answer": 3,
+      "explanation": "'Grasp all, lose all' is the equivalent proverb.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'অতি লোভে তাঁতি নষ্ট' এর ইংরেজি কোনটি?"
+    }
+  ]
+}

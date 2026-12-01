@@ -1,0 +1,71 @@
+{
+  "topic_id": "ict-02",
+  "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+  "section": "কম্পিউটার",
+  "topic": "কম্পিউটার",
+  "title": "ডাটাবেস ও নিরাপত্তা",
+  "note": [
+    "ডাটাবেস পরিচালনার সফটওয়্যারকে DBMS বলে; প্রাইমারি কি প্রতিটি রেকর্ডকে আলাদাভাবে শনাক্ত করে।",
+    "ফায়ারওয়াল নেটওয়ার্কে অননুমোদিত প্রবেশ ঠেকায়।",
+    "ফিশিং: ভুয়া ইমেইল বা ওয়েবসাইট দিয়ে পাসওয়ার্ড ও ব্যক্তিগত তথ্য হাতানো; ম্যালওয়্যার: ক্ষতিকর সফটওয়্যারের সাধারণ নাম।"
+  ],
+  "study_md": null,
+  "questions": [
+    {
+      "id": "ict-02-q01",
+      "options": [
+        "ইনডেক্স",
+        "ফরেন কি",
+        "কুয়েরি",
+        "প্রাইমারি কি"
+      ],
+      "answer": 3,
+      "explanation": "প্রাইমারি কি।",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "ডাটাবেসে প্রতিটি রেকর্ড আলাদাভাবে শনাক্ত করে কোনটি?"
+    },
+    {
+      "id": "ict-02-q02",
+      "options": [
+        "ফায়ারওয়াল",
+        "রাউটার",
+        "মডেম",
+        "সুইচ"
+      ],
+      "answer": 0,
+      "explanation": "ফায়ারওয়াল।",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "নেটওয়ার্কে অননুমোদিত প্রবেশ ঠেকায় কোনটি?"
+    },
+    {
+      "id": "ict-02-q03",
+      "options": [
+        "স্পুফিং",
+        "ফিশিং",
+        "হ্যাকিং",
+        "স্প্যামিং"
+      ],
+      "answer": 1,
+      "explanation": "ফিশিং।",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "ভুয়া ওয়েবসাইট বা ইমেইলের মাধ্যমে তথ্য হাতানোকে কী বলে?"
+    },
+    {
+      "id": "ict-02-q04",
+      "options": [
+        "Database Memory Storage",
+        "Database Management System",
+        "Data Binary Management System",
+        "Digital Base Main System"
+      ],
+      "answer": 1,
+      "explanation": "Database Management System।",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "DBMS-এর পূর্ণরূপ কী?"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "topic_id": "en-gr-04",
+  "subject": "ইংরেজি",
+  "section": "Grammar",
+  "topic": "Vocabulary",
+  "title": "Words, Idioms ও Phrases",
+  "note": [
+    "Synonym/Antonym, spelling, one-word substitution, idioms নিয়মিত আসে।",
+    "Commonly misspelt: Accommodation, Committee, Occurrence, Millennium।",
+    "Idioms: A piece of cake = খুব সহজ; Bury the hatchet = বিবাদ মিটিয়ে ফেলা।",
+    "One word: Polyglot = বহু ভাষা জানেন যিনি; Hydrophobia = জলাতঙ্ক।"
+  ],
+  "study_md": null,
+  "questions": [
+    {
+      "id": "en-gr-04-q01",
+      "options": [
+        "keep",
+        "adopt",
+        "forsake",
+        "retain"
+      ],
+      "answer": 2,
+      "explanation": "'Abandon' means to leave or forsake.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "Synonym of 'Abandon' is—"
+    },
+    {
+      "id": "en-gr-04-q02",
+      "options": [
+        "old",
+        "aged",
+        "antique",
+        "modern"
+      ],
+      "answer": 3,
+      "explanation": "The opposite of ancient is modern.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "Antonym of 'Ancient' is—"
+    },
+    {
+      "id": "en-gr-04-q03",
+      "options": [
+        "Accomodation",
+        "Acomodation",
+        "Accommodation",
+        "Acommodation"
+      ],
+      "answer": 2,
+      "explanation": "The correct spelling has double 'c' and double 'm'.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "Which spelling is correct?"
+    },
+    {
+      "id": "en-gr-04-q04",
+      "options": [
+        "a small share",
+        "a reward",
+        "very tasty",
+        "very easy"
+      ],
+      "answer": 3,
+      "explanation": "It means something very easy to do.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'A piece of cake' means—"
+    },
+    {
+      "id": "en-gr-04-q05",
+      "options": [
+        "linguist",
+        "polyglot",
+        "bilingual",
+        "translator"
+      ],
+      "answer": 1,
+      "explanation": "A polyglot knows and uses several languages.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "A person who can speak many languages is a—"
+    },
+    {
+      "id": "en-gr-04-q06",
+      "options": [
+        "to make peace",
+        "to dig a hole",
+        "to hide something",
+        "to start a fight"
+      ],
+      "answer": 0,
+      "explanation": "It means to end a quarrel and make peace.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Bury the hatchet' means—"
+    }
+  ]
+}

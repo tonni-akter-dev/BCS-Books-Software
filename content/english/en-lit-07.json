@@ -1,0 +1,86 @@
+{
+  "topic_id": "en-lit-07",
+  "subject": "ইংরেজি",
+  "section": "Literature",
+  "topic": "Romantic (১৭৯৮–১৮৩২)",
+  "title": "Byron, Shelley, Keats, Blake, Austen",
+  "note": [
+    "Lord Byron: Don Juan, Childe Harold's Pilgrimage।",
+    "P.B. Shelley: Ode to the West Wind, Prometheus Unbound, Ozymandias।",
+    "John Keats: Ode to a Nightingale, Ode on a Grecian Urn, Endymion ('A thing of beauty is a joy forever')।",
+    "William Blake: Songs of Innocence and of Experience; Jane Austen: Pride and Prejudice, Emma।"
+  ],
+  "study_md": null,
+  "questions": [
+    {
+      "id": "en-lit-07-q01",
+      "options": [
+        "Lord Byron",
+        "Wordsworth",
+        "P.B. Shelley",
+        "John Keats"
+      ],
+      "answer": 2,
+      "explanation": "Shelley wrote Ode to the West Wind.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Ode to the West Wind' is written by—"
+    },
+    {
+      "id": "en-lit-07-q02",
+      "options": [
+        "P.B. Shelley",
+        "John Keats",
+        "Wordsworth",
+        "Lord Byron"
+      ],
+      "answer": 1,
+      "explanation": "It is the opening line of Keats's Endymion.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'A thing of beauty is a joy forever' is a line by—"
+    },
+    {
+      "id": "en-lit-07-q03",
+      "options": [
+        "John Keats",
+        "Lord Byron",
+        "P.B. Shelley",
+        "Walter Scott"
+      ],
+      "answer": 1,
+      "explanation": "Lord Byron wrote Don Juan.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Don Juan' is written by—"
+    },
+    {
+      "id": "en-lit-07-q04",
+      "options": [
+        "Jane Austen",
+        "George Eliot",
+        "Charlotte Brontë",
+        "Emily Brontë"
+      ],
+      "answer": 0,
+      "explanation": "Jane Austen wrote Pride and Prejudice.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Pride and Prejudice' was written by—"
+    },
+    {
+      "id": "en-lit-07-q05",
+      "options": [
+        "Thomas Gray",
+        "William Blake",
+        "Wordsworth",
+        "Robert Burns"
+      ],
+      "answer": 1,
+      "explanation": "William Blake wrote Songs of Innocence.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Songs of Innocence' is by—"
+    }
+  ]
+}

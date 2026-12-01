@@ -1,0 +1,71 @@
+{
+  "topic_id": "en-lit-08",
+  "subject": "ইংরেজি",
+  "section": "Literature",
+  "topic": "Victorian (১৮৩২–১৯০১)",
+  "title": "কবি",
+  "note": [
+    "Alfred Tennyson: In Memoriam, Ulysses, Idylls of the King।",
+    "Robert Browning: dramatic monologue-এর জন্য বিখ্যাত; My Last Duchess।",
+    "Matthew Arnold: Dover Beach।"
+  ],
+  "study_md": null,
+  "questions": [
+    {
+      "id": "en-lit-08-q01",
+      "options": [
+        "Robert Browning",
+        "Thomas Hardy",
+        "Alfred Tennyson",
+        "Matthew Arnold"
+      ],
+      "answer": 2,
+      "explanation": "Tennyson wrote In Memoriam.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'In Memoriam' is written by—"
+    },
+    {
+      "id": "en-lit-08-q02",
+      "options": [
+        "odes",
+        "sonnets",
+        "epics",
+        "dramatic monologues"
+      ],
+      "answer": 3,
+      "explanation": "Browning is best known for dramatic monologues.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "Robert Browning is famous for—"
+    },
+    {
+      "id": "en-lit-08-q03",
+      "options": [
+        "Browning",
+        "Tennyson",
+        "Rossetti",
+        "Matthew Arnold"
+      ],
+      "answer": 3,
+      "explanation": "Matthew Arnold wrote Dover Beach.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Dover Beach' is a poem by—"
+    },
+    {
+      "id": "en-lit-08-q04",
+      "options": [
+        "Alfred Tennyson",
+        "Homer",
+        "Robert Browning",
+        "James Joyce"
+      ],
+      "answer": 0,
+      "explanation": "The poem 'Ulysses' is by Tennyson; the novel 'Ulysses' is by James Joyce.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "The poem 'Ulysses' was written by—"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+T|en-gr-01|ইংরেজি|Grammar|Parts of Speech|Noun, Pronoun, Adjective, Verb, Adverb, Preposition, Conjunction
+N|একটি শব্দ বাক্যে কী কাজ করছে তার ওপর নির্ভর করে সেটি কোন Parts of Speech।
+N|Non-finite verb: Infinitive (to go), Gerund (Swimming is good), Participle (a running train)।
+N|Number ও Gender-এর বিশেষ রূপ: phenomenon-phenomena, criterion-criteria; fox-vixen, drake-duck।
+N|Appropriate preposition: senior to, junior to, prefer to, superior to।
+Q|In 'He runs fast', the word 'fast' is a/an—|adjective|adverb|noun|verb|1|It modifies the verb 'runs', so it is an adverb.
+Q|What is the plural of 'phenomenon'?|phenomenons|phenomena|phenomenas|phenomenon|1|The Greek-origin plural is 'phenomena'.
+Q|What is the feminine of 'fox'?|foxess|vixen|doe|vixess|1|The female fox is a vixen.
+Q|In 'Swimming is good exercise', 'Swimming' is a—|participle|gerund|infinitive|finite verb|1|A verb+ing working as a noun is a gerund.
+Q|He is senior ___ me.|than|to|from|of|1|'Senior', 'junior', 'superior' take the preposition 'to'.
+T|en-gr-02|ইংরেজি|Grammar|Sentence|Tense, Voice, Narration, Transformation
+N|Voice change: Active ↔ Passive; প্রশ্নবাচক 'Who' Passive-এ 'By whom' হয়।
+N|Narration: reporting verb past হলে reported speech-এর tense পিছিয়ে যায় (am → was)।
+N|Tag question: 'Let's...' এর tag 'shall we?'; negative statement এর tag positive।
+N|Degree: 'No other boy is as tall as Rahim' = 'Rahim is the tallest boy'।
+Q|Passive form of 'Who did this?' is—|By whom was this done?|Who was this done by him?|By whom this was done?|Who has done this?|0|'Who' becomes 'By whom' and the verb becomes 'was done'.
+Q|He said, "I am ill." Indirect form:|He said that he is ill.|He said that he was ill.|He said that I was ill.|He told that he is ill.|1|Past reporting verb shifts 'am' to 'was' and 'I' to 'he'.
+Q|Let's go for a walk, ___?|shall we|will we|don't we|won't you|0|The tag for 'Let's' is 'shall we?'.
+Q|Superlative form of 'No other boy in the class is as tall as Rahim':|Rahim is taller than any boy.|Rahim is the tallest boy in the class.|Rahim is tallest boy.|Rahim is as tall as the class.|1|Positive to superlative: 'Rahim is the tallest boy in the class.'
+Q|'If you work hard, you will succeed' is a—|simple sentence|compound sentence|complex sentence|compound-complex sentence|2|It has a main clause and an 'if' subordinate clause.
+T|en-gr-03|ইংরেজি|Grammar|Clause ও Correction|Clauses, Error Detection
+N|Noun clause পুরো একটি noun-এর কাজ করে: 'I know that he is honest'।
+N|Each/Every/One of + plural noun হলেও verb singular হয়।
+N|Since নির্দিষ্ট সময়ের শুরু বোঝায় (since Monday); for সময়ের দৈর্ঘ্য (for two days)।
+Q|In 'I know that he is honest', the underlined part 'that he is honest' is a—|noun clause|adjective clause|adverb clause|principal clause|0|It works as the object of 'know', so it is a noun clause.
+Q|Each of the boys ___ a prize.|have|has|are having|were having|1|'Each of' takes a singular verb.
+Q|He has been ill ___ Monday.|for|since|from|by|1|'Since' is used with a point of time.
+Q|One of my friends ___ a doctor.|are|is|were|be|1|The subject is 'One', so the verb is singular.
+T|en-gr-04|ইংরেজি|Grammar|Vocabulary|Words, Idioms ও Phrases
+N|Synonym/Antonym, spelling, one-word substitution, idioms নিয়মিত আসে।
+N|Commonly misspelt: Accommodation, Committee, Occurrence, Millennium।
+N|Idioms: A piece of cake = খুব সহজ; Bury the hatchet = বিবাদ মিটিয়ে ফেলা।
+N|One word: Polyglot = বহু ভাষা জানেন যিনি; Hydrophobia = জলাতঙ্ক।
+Q|Synonym of 'Abandon' is—|keep|forsake|adopt|retain|1|'Abandon' means to leave or forsake.
+Q|Antonym of 'Ancient' is—|old|modern|antique|aged|1|The opposite of ancient is modern.
+Q|Which spelling is correct?|Acommodation|Accomodation|Accommodation|Acomodation|2|The correct spelling has double 'c' and double 'm'.
+Q|'A piece of cake' means—|very easy|very tasty|a small share|a reward|0|It means something very easy to do.
+Q|A person who can speak many languages is a—|linguist|polyglot|bilingual|translator|1|A polyglot knows and uses several languages.
+Q|'Bury the hatchet' means—|to hide something|to make peace|to start a fight|to dig a hole|1|It means to end a quarrel and make peace.
+T|en-gr-05|ইংরেজি|Grammar|Composition|Paragraph, Letter, Application, Translation
+N|Paragraph-এর প্রথম বাক্যকে সাধারণত topic sentence বলা হয়।
+N|Formal letter বা application শেষ হয় 'Yours faithfully' দিয়ে; পরিচিত কাউকে লিখলে 'Yours sincerely'।
+N|Proverb translation: বিপদে বন্ধুর পরিচয় = A friend in need is a friend indeed; অতি লোভে তাঁতি নষ্ট = Grasp all, lose all।
+Q|The sentence that states the main idea of a paragraph is the—|topic sentence|concluding sentence|supporting sentence|transition|0|The topic sentence states the main idea, usually at the start.
+Q|A formal application usually ends with—|Yours lovingly|Yours faithfully|With love|Cheers|1|'Yours faithfully' is used in formal letters and applications.
+Q|'বিপদে বন্ধুর পরিচয়' এর সঠিক অনুবাদ কোনটি?|A friend in need is a friend indeed.|Friends are found in danger.|Danger shows friends.|A friend is needed in danger.|0|This is the standard English proverb.
+Q|'অতি লোভে তাঁতি নষ্ট' এর ইংরেজি কোনটি?|Greed is good.|Grasp all, lose all.|Too many cooks spoil the broth.|Haste makes waste.|1|'Grasp all, lose all' is the equivalent proverb.
+T|en-lit-01|ইংরেজি|Literature|Old ও Middle English|Old English (৪৫০–১০৬৬), Middle English (১০৬৬–১৫০০)
+N|Old English যুগের বিখ্যাত মহাকাব্য Beowulf।
+N|Geoffrey Chaucer: 'Father of English Poetry'; বিখ্যাত রচনা The Canterbury Tales; তিনি Middle English যুগের কবি।
+Q|Who is known as the 'Father of English Poetry'?|Shakespeare|Geoffrey Chaucer|John Milton|Edmund Spenser|1|Geoffrey Chaucer is called the Father of English Poetry.
+Q|'The Canterbury Tales' was written by—|Chaucer|Spenser|Langland|Milton|0|Geoffrey Chaucer wrote The Canterbury Tales.
+Q|'Beowulf' belongs to which period?|Old English|Middle English|Renaissance|Romantic|0|Beowulf is the best-known Old English epic.
+T|en-lit-02|ইংরেজি|Literature|Renaissance / Elizabethan|William Shakespeare
+N|জন্ম ১৫৬৪, Stratford-upon-Avon; ৩৭টির মতো নাটক ও ১৫৪টি sonnet লিখেছেন।
+N|Tragedy: Hamlet, Macbeth, Othello, King Lear, Romeo and Juliet।
+N|Comedy: As You Like It, Twelfth Night, The Merchant of Venice (Shylock), A Midsummer Night's Dream; Romance: The Tempest (Prospero)।
+N|'To be or not to be, that is the question' — Hamlet।
+Q|'To be or not to be, that is the question' is from—|Macbeth|Hamlet|Othello|King Lear|1|It is Hamlet's famous soliloquy.
+Q|How many sonnets did Shakespeare write?|100|154|144|184|1|Shakespeare wrote 154 sonnets.
+Q|'Shylock' is a character in—|The Merchant of Venice|Othello|The Tempest|As You Like It|0|Shylock is the moneylender in The Merchant of Venice.
+Q|'Prospero' is a character in—|The Tempest|Hamlet|Twelfth Night|Macbeth|0|Prospero is the central character of The Tempest.
+Q|Shakespeare was born in—|London|Stratford-upon-Avon|Oxford|Canterbury|1|He was born in Stratford-upon-Avon in 1564.
+T|en-lit-03|ইংরেজি|Literature|Renaissance / Elizabethan|Marlowe, Spenser, Bacon, Ben Jonson, Donne
+N|Christopher Marlowe: Doctor Faustus, Tamburlaine, The Jew of Malta, Hero and Leander।
+N|Edmund Spenser: The Faerie Queene; তাঁকে 'Poet's poet' বলা হয়।
+N|Francis Bacon: Essays; 'Father of English Essay'।
+N|Ben Jonson: Every Man in His Humour, Volpone; John Donne: Metaphysical poet, Holy Sonnets।
+Q|'Doctor Faustus' was written by—|Ben Jonson|Christopher Marlowe|Thomas Kyd|Shakespeare|1|Christopher Marlowe wrote Doctor Faustus.
+Q|'The Faerie Queene' is written by—|Edmund Spenser|Philip Sidney|John Donne|John Milton|0|Edmund Spenser wrote The Faerie Queene.
+Q|Who is called the 'Father of English Essay'?|Francis Bacon|Charles Lamb|Joseph Addison|Samuel Johnson|0|Francis Bacon is known as the Father of English Essay.
+Q|'Every Man in His Humour' is a drama by—|Ben Jonson|John Marston|John Dryden|Marlowe|0|Ben Jonson wrote this comedy.
+Q|'Hero and Leander' is a poem written by—|Christopher Marlowe|William Shakespeare|Ben Jonson|John Dryden|0|Christopher Marlowe wrote Hero and Leander.
+Q|John Donne is best known as a—|Romantic poet|Metaphysical poet|Victorian novelist|Restoration dramatist|1|Donne is the leading Metaphysical poet.
+T|en-lit-04|ইংরেজি|Literature|Puritan ও Restoration|John Milton, Dryden, Bunyan
+N|John Milton: Paradise Lost (১২টি book), Paradise Regained, Samson Agonistes, Areopagitica।
+N|Restoration period শুরু ১৬৬০ সালে, রাজতন্ত্র পুনঃপ্রতিষ্ঠার সময়।
+N|John Dryden: All for Love, Absalom and Achitophel, MacFlecknoe; John Bunyan: The Pilgrim's Progress।
+Q|'Paradise Lost' was written by—|John Milton|John Dryden|John Bunyan|John Donne|0|John Milton wrote Paradise Lost.
+Q|The Restoration period in English literature begins in—|1558|1660|1700|1798|1|It begins in 1660 with the restoration of the monarchy.
+Q|'The Pilgrim's Progress' is written by—|John Bunyan|John Milton|Daniel Defoe|Jonathan Swift|0|John Bunyan wrote The Pilgrim's Progress.
+Q|'All for Love' is a play by—|John Dryden|William Congreve|Ben Jonson|Marlowe|0|John Dryden wrote All for Love.
+T|en-lit-05|ইংরেজি|Literature|Neoclassical / Augustan (১৮শ শতক)|Pope, Swift, Johnson, Gray ও ঔপন্যাসিকেরা
+N|Alexander Pope: The Rape of the Lock, An Essay on Man, The Dunciad।
+N|Jonathan Swift: Gulliver's Travels, A Modest Proposal।
+N|Samuel Johnson: A Dictionary of the English Language (১৭৫৫); Thomas Gray: Elegy Written in a Country Churchyard।
+N|Daniel Defoe: Robinson Crusoe; Samuel Richardson: Pamela; Henry Fielding: Tom Jones; Oliver Goldsmith: She Stoops to Conquer।
+Q|'Gulliver's Travels' was written by—|Jonathan Swift|Daniel Defoe|Alexander Pope|Henry Fielding|0|Jonathan Swift wrote Gulliver's Travels.
+Q|'The Rape of the Lock' is written by—|Alexander Pope|John Dryden|Thomas Gray|Samuel Johnson|0|Alexander Pope wrote this mock-epic.
+Q|'A Dictionary of the English Language' (1755) was compiled by—|Samuel Johnson|Noah Webster|Jonathan Swift|Joseph Addison|0|Samuel Johnson compiled it.
+Q|'Elegy Written in a Country Churchyard' is by—|Thomas Gray|William Collins|Oliver Goldsmith|Alexander Pope|0|Thomas Gray wrote this elegy.
+Q|'Robinson Crusoe' was written by—|Daniel Defoe|Jonathan Swift|Samuel Richardson|Henry Fielding|0|Daniel Defoe wrote Robinson Crusoe.
+T|en-lit-06|ইংরেজি|Literature|Romantic (১৭৯৮–১৮৩২)|Wordsworth ও Coleridge
+N|১৭৯৮ সালে Wordsworth ও Coleridge-এর যৌথ 'Lyrical Ballads' প্রকাশের মাধ্যমে Romantic যুগ শুরু।
+N|William Wordsworth: The Prelude, Daffodils (I Wandered Lonely as a Cloud), The Solitary Reaper, Tintern Abbey।
+N|S.T. Coleridge: The Rime of the Ancient Mariner, Kubla Khan, Christabel।
+Q|'Lyrical Ballads' was published in—|1789|1798|1812|1832|1|It was published in 1798 and is taken as the start of the Romantic period.
+Q|'The Solitary Reaper' is written by—|William Wordsworth|S.T. Coleridge|John Keats|P.B. Shelley|0|William Wordsworth wrote The Solitary Reaper.
+Q|'The Rime of the Ancient Mariner' is by—|S.T. Coleridge|William Wordsworth|Lord Byron|William Blake|0|S.T. Coleridge wrote it.
+Q|Which of the following writers belongs to the Romantic period?|Alexander Pope|S.T. Coleridge|John Dryden|T.S. Eliot|1|Coleridge is a major Romantic poet.
+Q|'Kubla Khan' is a poem by—|S.T. Coleridge|John Keats|Lord Byron|William Wordsworth|0|Coleridge wrote Kubla Khan.
+T|en-lit-07|ইংরেজি|Literature|Romantic (১৭৯৮–১৮৩২)|Byron, Shelley, Keats, Blake, Austen
+N|Lord Byron: Don Juan, Childe Harold's Pilgrimage।
+N|P.B. Shelley: Ode to the West Wind, Prometheus Unbound, Ozymandias।
+N|John Keats: Ode to a Nightingale, Ode on a Grecian Urn, Endymion ('A thing of beauty is a joy forever')।
+N|William Blake: Songs of Innocence and of Experience; Jane Austen: Pride and Prejudice, Emma।
+Q|'Ode to the West Wind' is written by—|P.B. Shelley|John Keats|Lord Byron|Wordsworth|0|Shelley wrote Ode to the West Wind.
+Q|'A thing of beauty is a joy forever' is a line by—|John Keats|P.B. Shelley|Lord Byron|Wordsworth|0|It is the opening line of Keats's Endymion.
+Q|'Don Juan' is written by—|Lord Byron|P.B. Shelley|Walter Scott|John Keats|0|Lord Byron wrote Don Juan.
+Q|'Pride and Prejudice' was written by—|Jane Austen|Charlotte Brontë|George Eliot|Emily Brontë|0|Jane Austen wrote Pride and Prejudice.
+Q|'Songs of Innocence' is by—|William Blake|Robert Burns|Thomas Gray|Wordsworth|0|William Blake wrote Songs of Innocence.
+T|en-lit-08|ইংরেজি|Literature|Victorian (১৮৩২–১৯০১)|কবি
+N|Alfred Tennyson: In Memoriam, Ulysses, Idylls of the King।
+N|Robert Browning: dramatic monologue-এর জন্য বিখ্যাত; My Last Duchess।
+N|Matthew Arnold: Dover Beach।
+Q|'In Memoriam' is written by—|Alfred Tennyson|Robert Browning|Matthew Arnold|Thomas Hardy|0|Tennyson wrote In Memoriam.
+Q|Robert Browning is famous for—|sonnets|dramatic monologues|epics|odes|1|Browning is best known for dramatic monologues.
+Q|'Dover Beach' is a poem by—|Matthew Arnold|Tennyson|Browning|Rossetti|0|Matthew Arnold wrote Dover Beach.
+Q|The poem 'Ulysses' was written by—|Alfred Tennyson|James Joyce|Homer|Robert Browning|0|The poem 'Ulysses' is by Tennyson; the novel 'Ulysses' is by James Joyce.
+T|en-lit-09|ইংরেজি|Literature|Victorian (১৮৩২–১৯০১)|ঔপন্যাসিক
+N|Charles Dickens: Oliver Twist, David Copperfield, A Tale of Two Cities, Great Expectations, Hard Times।
+N|Thomas Hardy: Tess of the d'Urbervilles, Far from the Madding Crowd, Jude the Obscure।
+N|Charlotte Brontë: Jane Eyre; Emily Brontë: Wuthering Heights; George Eliot: Middlemarch, Silas Marner।
+Q|'Oliver Twist' was written by—|Charles Dickens|Thomas Hardy|George Eliot|W.M. Thackeray|0|Charles Dickens wrote Oliver Twist.
+Q|'Tess of the d'Urbervilles' is a novel by—|Thomas Hardy|Charles Dickens|Jane Austen|D.H. Lawrence|0|Thomas Hardy wrote it.
+Q|'Wuthering Heights' was written by—|Charlotte Brontë|Emily Brontë|Anne Brontë|George Eliot|1|Emily Brontë wrote Wuthering Heights.
+Q|'Jane Eyre' was written by—|Charlotte Brontë|Emily Brontë|Jane Austen|Virginia Woolf|0|Charlotte Brontë wrote Jane Eyre.
+Q|'A Tale of Two Cities' is set in—|London and Paris|London and Rome|Paris and Venice|Dublin and London|0|Dickens set it in London and Paris during the French Revolution.
+T|en-lit-10|ইংরেজি|Literature|Modern (২০শ শতক)|নাট্যকার ও কবি
+N|G.B. Shaw: Pygmalion, Arms and the Man, Candida, Man and Superman।
+N|T.S. Eliot: The Waste Land, Murder in the Cathedral; W.B. Yeats: The Second Coming, Sailing to Byzantium (নোবেল ১৯২৩)।
+N|Samuel Beckett: Waiting for Godot; Oscar Wilde: The Importance of Being Earnest, The Picture of Dorian Gray।
+Q|'Pygmalion' is a play by—|G.B. Shaw|Oscar Wilde|J.M. Synge|T.S. Eliot|0|George Bernard Shaw wrote Pygmalion.
+Q|'The Waste Land' was written by—|T.S. Eliot|W.B. Yeats|W.H. Auden|Ezra Pound|0|T.S. Eliot wrote The Waste Land.
+Q|'Waiting for Godot' is written by—|Samuel Beckett|Harold Pinter|John Osborne|G.B. Shaw|0|Samuel Beckett wrote Waiting for Godot.
+Q|'Arms and the Man' is a play by—|G.B. Shaw|Oscar Wilde|Christopher Marlowe|John Galsworthy|0|G.B. Shaw wrote Arms and the Man.
+T|en-lit-11|ইংরেজি|Literature|Modern (২০শ শতক)|ঔপন্যাসিক ও গল্পকার
+N|James Joyce: Ulysses, Dubliners; Virginia Woolf: Mrs Dalloway, To the Lighthouse; D.H. Lawrence: Sons and Lovers।
+N|George Orwell: Animal Farm, Nineteen Eighty-Four, Burmese Days, The Road to Wigan Pier।
+N|W. Somerset Maugham: Of Human Bondage; H.G. Wells: The Time Machine; E.M. Forster: A Passage to India।
+Q|'Animal Farm' was written by—|George Orwell|Aldous Huxley|H.G. Wells|Somerset Maugham|0|George Orwell wrote Animal Farm.
+Q|Who is the author of 'Of Human Bondage'?|Charles Dickens|D.H. Lawrence|Jane Austen|Somerset Maugham|3|W. Somerset Maugham wrote it.
+Q|'The Road to Wigan Pier' and 'Burmese Days' are written by—|George Eliot|Arundhati Roy|Geoffrey Hill|George Orwell|3|Both are by George Orwell.
+Q|'A Passage to India' was written by—|E.M. Forster|Rudyard Kipling|Joseph Conrad|Salman Rushdie|0|E.M. Forster wrote A Passage to India.
+Q|The novel 'Ulysses' was written by—|James Joyce|Alfred Tennyson|Virginia Woolf|Homer|0|James Joyce wrote the novel Ulysses.
+T|en-lit-12|ইংরেজি|Literature|আমেরিকান ও অন্যান্য সাহিত্য|আমেরিকান ও বিশ্বসাহিত্য
+N|Ernest Hemingway: The Old Man and the Sea, A Farewell to Arms।
+N|O. Henry: The Gift of the Magi; Arthur Miller: Death of a Salesman।
+N|Arundhati Roy: The God of Small Things (বুকার ১৯৯৭); Leo Tolstoy: War and Peace; Homer: Iliad, Odyssey।
+Q|'The Old Man and the Sea' was written by—|Ernest Hemingway|Mark Twain|John Steinbeck|William Faulkner|0|Ernest Hemingway wrote it.
+Q|'The Gift of the Magi' is a short story by—|O. Henry|Edgar Allan Poe|Mark Twain|Guy de Maupassant|0|O. Henry wrote The Gift of the Magi.
+Q|'The God of Small Things' is written by—|Arundhati Roy|Kiran Desai|Jhumpa Lahiri|Salman Rushdie|0|Arundhati Roy wrote it and won the Booker Prize in 1997.
+Q|'Death of a Salesman' is a play by—|Arthur Miller|Tennessee Williams|Eugene O'Neill|Edward Albee|0|Arthur Miller wrote it.
+Q|'War and Peace' was written by—|Leo Tolstoy|Fyodor Dostoevsky|Anton Chekhov|Maxim Gorky|0|Leo Tolstoy wrote War and Peace.
+T|en-lit-13|ইংরেজি|Literature|বিবিধ|Literary Terms ও Quotations
+N|Alliteration: শব্দের শুরুতে একই ব্যঞ্জনধ্বনির পুনরাবৃত্তি ('Peter Piper picked...')।
+N|Elegy: শোকগাথা; Ode: কোনো বিষয়কে সম্বোধন করে গম্ভীর গীতিকবিতা; Sonnet: ১৪ লাইনের কবিতা।
+N|Aside: নাটকে চরিত্রের এমন সংলাপ যা দর্শক শোনে কিন্তু অন্য চরিত্ররা শোনে না।
+Q|Repetition of the same initial consonant sound in nearby words is called—|alliteration|assonance|metaphor|irony|0|That is alliteration.
+Q|A sonnet has how many lines?|12|14|16|10|1|A sonnet has 14 lines.
+Q|An elegy is a poem of—|mourning|celebration|satire|adventure|0|An elegy laments someone's death.
+Q|A speech in a play heard by the audience but not by other characters is—|soliloquy|aside|monologue|chorus|1|That is an aside.

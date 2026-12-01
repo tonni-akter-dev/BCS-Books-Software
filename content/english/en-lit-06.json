@@ -1,0 +1,85 @@
+{
+  "topic_id": "en-lit-06",
+  "subject": "ইংরেজি",
+  "section": "Literature",
+  "topic": "Romantic (১৭৯৮–১৮৩২)",
+  "title": "Wordsworth ও Coleridge",
+  "note": [
+    "১৭৯৮ সালে Wordsworth ও Coleridge-এর যৌথ 'Lyrical Ballads' প্রকাশের মাধ্যমে Romantic যুগ শুরু।",
+    "William Wordsworth: The Prelude, Daffodils (I Wandered Lonely as a Cloud), The Solitary Reaper, Tintern Abbey।",
+    "S.T. Coleridge: The Rime of the Ancient Mariner, Kubla Khan, Christabel।"
+  ],
+  "study_md": null,
+  "questions": [
+    {
+      "id": "en-lit-06-q01",
+      "options": [
+        "1832",
+        "1812",
+        "1798",
+        "1789"
+      ],
+      "answer": 2,
+      "explanation": "It was published in 1798 and is taken as the start of the Romantic period.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Lyrical Ballads' was published in—"
+    },
+    {
+      "id": "en-lit-06-q02",
+      "options": [
+        "John Keats",
+        "P.B. Shelley",
+        "William Wordsworth",
+        "S.T. Coleridge"
+      ],
+      "answer": 2,
+      "explanation": "William Wordsworth wrote The Solitary Reaper.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'The Solitary Reaper' is written by—"
+    },
+    {
+      "id": "en-lit-06-q03",
+      "options": [
+        "William Blake",
+        "S.T. Coleridge",
+        "Lord Byron",
+        "William Wordsworth"
+      ],
+      "answer": 1,
+      "explanation": "S.T. Coleridge wrote it.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'The Rime of the Ancient Mariner' is by—"
+    },
+    {
+      "id": "en-lit-06-q04",
+      "options": [
+        "John Dryden",
+        "T.S. Eliot",
+        "S.T. Coleridge",
+        "Alexander Pope"
+      ],
+      "answer": 2,
+      "explanation": "Coleridge is a major Romantic poet.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "Which of the following writers belongs to the Romantic period?"
+    },
+    {
+      "id": "en-lit-06-q05",
+      "options": [
+        "S.T. Coleridge",
+        "William Wordsworth",
+        "Lord Byron",
+        "John Keats"
+      ],
+      "answer": 0,
+      "explanation": "Coleridge wrote Kubla Khan.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Kubla Khan' is a poem by—"
+    }
+  ]
+}

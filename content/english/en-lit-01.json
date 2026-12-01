@@ -1,0 +1,56 @@
+{
+  "topic_id": "en-lit-01",
+  "subject": "ইংরেজি",
+  "section": "Literature",
+  "topic": "Old ও Middle English",
+  "title": "Old English (৪৫০–১০৬৬), Middle English (১০৬৬–১৫০০)",
+  "note": [
+    "Old English যুগের বিখ্যাত মহাকাব্য Beowulf।",
+    "Geoffrey Chaucer: 'Father of English Poetry'; বিখ্যাত রচনা The Canterbury Tales; তিনি Middle English যুগের কবি।"
+  ],
+  "study_md": null,
+  "questions": [
+    {
+      "id": "en-lit-01-q01",
+      "options": [
+        "Shakespeare",
+        "Geoffrey Chaucer",
+        "John Milton",
+        "Edmund Spenser"
+      ],
+      "answer": 1,
+      "explanation": "Geoffrey Chaucer is called the Father of English Poetry.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "Who is known as the 'Father of English Poetry'?"
+    },
+    {
+      "id": "en-lit-01-q02",
+      "options": [
+        "Milton",
+        "Langland",
+        "Chaucer",
+        "Spenser"
+      ],
+      "answer": 2,
+      "explanation": "Geoffrey Chaucer wrote The Canterbury Tales.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'The Canterbury Tales' was written by—"
+    },
+    {
+      "id": "en-lit-01-q03",
+      "options": [
+        "Renaissance",
+        "Middle English",
+        "Romantic",
+        "Old English"
+      ],
+      "answer": 3,
+      "explanation": "Beowulf is the best-known Old English epic.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Beowulf' belongs to which period?"
+    }
+  ]
+}

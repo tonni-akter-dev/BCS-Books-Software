@@ -1,0 +1,71 @@
+{
+  "topic_id": "en-lit-10",
+  "subject": "ইংরেজি",
+  "section": "Literature",
+  "topic": "Modern (২০শ শতক)",
+  "title": "নাট্যকার ও কবি",
+  "note": [
+    "G.B. Shaw: Pygmalion, Arms and the Man, Candida, Man and Superman।",
+    "T.S. Eliot: The Waste Land, Murder in the Cathedral; W.B. Yeats: The Second Coming, Sailing to Byzantium (নোবেল ১৯২৩)।",
+    "Samuel Beckett: Waiting for Godot; Oscar Wilde: The Importance of Being Earnest, The Picture of Dorian Gray।"
+  ],
+  "study_md": null,
+  "questions": [
+    {
+      "id": "en-lit-10-q01",
+      "options": [
+        "Oscar Wilde",
+        "G.B. Shaw",
+        "T.S. Eliot",
+        "J.M. Synge"
+      ],
+      "answer": 1,
+      "explanation": "George Bernard Shaw wrote Pygmalion.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Pygmalion' is a play by—"
+    },
+    {
+      "id": "en-lit-10-q02",
+      "options": [
+        "Ezra Pound",
+        "T.S. Eliot",
+        "W.B. Yeats",
+        "W.H. Auden"
+      ],
+      "answer": 1,
+      "explanation": "T.S. Eliot wrote The Waste Land.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'The Waste Land' was written by—"
+    },
+    {
+      "id": "en-lit-10-q03",
+      "options": [
+        "John Osborne",
+        "Samuel Beckett",
+        "Harold Pinter",
+        "G.B. Shaw"
+      ],
+      "answer": 1,
+      "explanation": "Samuel Beckett wrote Waiting for Godot.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Waiting for Godot' is written by—"
+    },
+    {
+      "id": "en-lit-10-q04",
+      "options": [
+        "John Galsworthy",
+        "Oscar Wilde",
+        "Christopher Marlowe",
+        "G.B. Shaw"
+      ],
+      "answer": 3,
+      "explanation": "G.B. Shaw wrote Arms and the Man.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "'Arms and the Man' is a play by—"
+    }
+  ]
+}

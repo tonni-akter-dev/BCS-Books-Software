@@ -1,0 +1,71 @@
+{
+  "topic_id": "en-gr-03",
+  "subject": "ইংরেজি",
+  "section": "Grammar",
+  "topic": "Clause ও Correction",
+  "title": "Clauses, Error Detection",
+  "note": [
+    "Noun clause পুরো একটি noun-এর কাজ করে: 'I know that he is honest'।",
+    "Each/Every/One of + plural noun হলেও verb singular হয়।",
+    "Since নির্দিষ্ট সময়ের শুরু বোঝায় (since Monday); for সময়ের দৈর্ঘ্য (for two days)।"
+  ],
+  "study_md": null,
+  "questions": [
+    {
+      "id": "en-gr-03-q01",
+      "options": [
+        "noun clause",
+        "adjective clause",
+        "adverb clause",
+        "principal clause"
+      ],
+      "answer": 0,
+      "explanation": "It works as the object of 'know', so it is a noun clause.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "In 'I know that he is honest', the underlined part 'that he is honest' is a—"
+    },
+    {
+      "id": "en-gr-03-q02",
+      "options": [
+        "has",
+        "have",
+        "are having",
+        "were having"
+      ],
+      "answer": 0,
+      "explanation": "'Each of' takes a singular verb.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "Each of the boys ___ a prize."
+    },
+    {
+      "id": "en-gr-03-q03",
+      "options": [
+        "by",
+        "for",
+        "since",
+        "from"
+      ],
+      "answer": 2,
+      "explanation": "'Since' is used with a point of time.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "He has been ill ___ Monday."
+    },
+    {
+      "id": "en-gr-03-q04",
+      "options": [
+        "are",
+        "were",
+        "is",
+        "be"
+      ],
+      "answer": 2,
+      "explanation": "The subject is 'One', so the verb is singular.",
+      "source": "অনুশীলন",
+      "verified": false,
+      "question": "One of my friends ___ a doctor."
+    }
+  ]
+}
